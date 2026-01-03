@@ -1,0 +1,123 @@
+﻿@using GCTL.Core.ViewModels.CRM.Customer
+@model WarehouseVM
+<div data-init="initWarehouseForm">
+    <div class="d-flex flex-column h-100 my-3">
+        <h5 class="mb-2 text-body-highlight ms-7 fs-7 fw-semibold ms-2">Add Warehouse</h5>
+        <div class="row g-3">
+            <form id="WarehouseForm" action="/Customers/SaveWarehouse" method="post">
+                <input type="hidden" asp-for="Wid" value="0" />
+                <div class="row px-5">
+                    <!-- Left Section -->
+                    <div class="col-md-6">
+                        <div class="col-12 mb-2">
+                            <label class="form-label">Customer Name</label>
+                            <select asp-for="WCustomerID" id="WCustomerID" class="select2">
+                                <option value="">Select Customer</option>
+                            </select>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12 mb-2">
+                                <label class="form-label">Warehouse Name</label>
+                                <input type="text" asp-for="WName" class="form-control" placeholder="Address">
+                            </div>
+                            <div class="col-md-6 pe-1 col-sm-6 mb-2">
+                                <label class="form-label req">First Name</label>
+                                <input type="text" asp-for="WFirstName" class="form-control" placeholder="e.g. John">
+                            </div>
+                            <div class="col-md-6 ps-1 col-sm-6 mb-2">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" asp-for="WLastName" class="form-control" placeholder="e.g. Smith">
+                            </div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-md-6 pe-1 col-sm-6">
+                                <label class="form-label">Phone</label>
+                                <input class="form-control" asp-for="WPhone" type="tel" placeholder="+8801XXXXXXXXX" />
+                                <span asp-validation-for="WPhone" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 ps-1 col-sm-6">
+                                <label class="form-label">Other Phone</label>
+                                <input class="form-control" asp-for="WOtherPhone" placeholder="+8801XXXXXXXXX" />
+                            </div>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label class="form-label">Email</label>
+                            <input type="text" asp-for="WEmail" class="form-control" placeholder="example@domain.com">
+                            <div class="text-danger" id="errorShow"></div>
+                        </div>
+                    </div>
+                    <!-- Right Section -->
+                    <div class="col-md-6">
+                        <div class="col-md-12">
+                            <div class="mb-2">
+                                <label class="form-label">Full Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </span>
+                                    <input type="text" asp-for="WFullAddress" class="form-control" placeholder="e.g. 123 Main Street, Dhaka">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-6 pe-1 col-sm-6 mb-2">
+                                    <label class="form-label">Street</label>
+                                    <input type="text" asp-for="WStreet" class="form-control" placeholder="e.g. Banani Road 11">
+                                </div>
+                                <div class="col-md-6 ps-1 col-sm-6 mb-2">
+                                    <label class="form-label">City</label>
+                                    <input type="text" asp-for="WCity" class="form-control" placeholder="e.g. Dhaka">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-6 pe-1 col-sm-6 mb-2">
+                                    <label class="form-label">Additional Address</label>
+                                    <input type="text" asp-for="WAdditionaladdress" class="form-control" placeholder="e.g. Apartment 4B, 2nd Floor">
+                                </div>
+                                <div class="col-md-6 ps-1 col-sm-6 mb-2">
+                                    <label class="form-label">State/Province</label>
+                                    <input type="text" asp-for="WState" class="form-control" placeholder="e.g. Dhaka Division">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-6 pe-1 col-sm-6 mb-2">
+                                    <label class="form-label">Zip/Postal Code</label>
+                                    <input asp-for="WPostalCode" type="text" class="form-control" placeholder="e.g. 1207">
+                                </div>
+                                <div class="col-md-6 ps-1 col-sm-6">
+                                    <label for="priorityID">Country</label>
+                                    <select asp-for="WCountryID" id="WCountryID" class=" select2">
+                                        <option value="">Select Country</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="row">
+                                <div class="col-md-6 pe-1 col-sm-6 mb-2">
+                                    <label class="form-label">Latitude</label>
+                                    <input type="text" asp-for="WLatitude" class="form-control" placeholder="e.g. 23.8103">
+                                </div>
+                                <div class="col-md-6 ps-1 col-sm-6 mb-2">
+                                    <label class="form-label">Longitude</label>
+                                    <input type="text" asp-for="WLongitude" class="form-control" placeholder="e.g. 90.4125">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="modal-footer border-0 pt-0 pb-2 mx-5 gap-2">
+                    <button type="button" class="btn btn-primary" id="saveAndExit">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<script src="~/js/pages/crm/Customer/warehouse.js"></script>

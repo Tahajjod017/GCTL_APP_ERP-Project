@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\GCTL_App.props" />
+</Project>

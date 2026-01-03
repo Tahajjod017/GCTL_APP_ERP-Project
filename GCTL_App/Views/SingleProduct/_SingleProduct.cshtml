@@ -1,0 +1,1124 @@
+﻿@model GCTL.Core.ViewModels.POS.Product.SingleProduct.SingleProductViewModel
+
+
+<link href="https://cdn.jsdelivr.net/npm/lucide-static@0.16.29/font/lucide.min.css" rel="stylesheet">
+
+
+<link href="~/css/pages/product/_SingleProduct.css" rel="stylesheet" />
+
+
+<form asp-action="AddSingleProduct" asp-controller="SingleProduct" id="singleProductForm" method="post" enctype="multipart/form-data" class="">
+
+    <h2 class="accordion-header" id="headingSpacingOne">
+        <div class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#SpacingOne"
+             aria-expanded="true" aria-controls="SpacingOne">
+            <div class="d-flex align-items-center justify-content-between flex-fill">
+                <h5 class="d-flex align-items-center my-3">
+                    <i data-feather="info" class="text-primary me-2"></i>
+                    <span>@Html.SmartLocalize("Product Information (Single Product)")</span>
+                </h5>
+            </div>
+        </div>
+    </h2>
+
+    <div class=" bg-body-emphasis p-3 add-product">
+
+        <div class="accordions-items-seperate border-0" id="accordionSpacingExample">
+
+            <input type="hidden" id="advancedPricingData" name="AdvancedPricingJson" />
+
+            <!-- Product Information Section -->
+            <div class="accordion-item mb-4">
+
+                <div id="SpacingOne" class="accordion-collapse collapse show" aria-labelledby="headingSpacingOne">
+                    <div class="accordion-body">
+
+                        <div class="row ">
+                            <div class="col-sm-12 col-12">
+                                <div class="mb-3">
+                                    <label asp-for="ProductType" class="form-label">@Html.SmartLocalize("Product Type")</label>
+                                    <select asp-for="ProductType" id="singleProductType" class="form-select searchableSelect" asp-items="@ViewBag.ProductTypeDD as SelectList">
+                                    </select>
+                                    <span asp-validation-for="ProductType" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6 col-12">
+                                <div class="mb-3">
+                                    <label asp-for="ProductName" class="form-label">@Html.SmartLocalize("Product Name")</label>
+                                    <input asp-for="ProductName" id="singleProductName" type="text" class="form-control border-1">
+                                    <span asp-validation-for="ProductName" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6 col-12">
+                                <div class="mb-3">
+                                    <label asp-for="SKU" class="form-label">@Html.SmartLocalize("SKU")</label>
+                                    <input asp-for="SKU" id="singleSKU" type="text" class="form-control border-1">
+                                    <span asp-validation-for="SKU" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="addservice-info">
+                            <div class="row">
+                                <div class="col-sm-6 col-12">
+                                    <div class="mb-3">
+                                        <div class="add-newplus">
+                                            <label asp-for="Category" class="form-label">@Html.SmartLocalize("Category")</label>
+                                            <a href="#" data-bs-toggle="modal" data-bs-target="#add-product-category" class="text-decoration-none">
+                                                <i data-feather="plus-circle" class="plus-down-add me-1"></i><span>@Html.SmartLocalize("Add New")</span>
+                                            </a>
+                                        </div>
+                                        <select asp-for="Category" id="singleCategory" class="form-select searchableSelect" asp-items="@ViewBag.CategoryDD as SelectList">
+                                            <option value="">@Html.SmartLocalize("Select")</option>
+
+                                        </select>
+                                        <span asp-validation-for="Category" class="text-danger"></span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 col-12">
+                                    <div class="mb-3">
+                                        <label asp-for="SubCategory" class="form-label">@Html.SmartLocalize("Sub Category")</label>
+                                        <select asp-for="SubCategory" id="singleSubCategory" class="form-select searchableSelect" asp-items="@ViewBag.SubCategoryDD as SelectList">
+                                            <option value="">@Html.SmartLocalize("Select")</option>
+
+                                        </select>
+                                        <span asp-validation-for="SubCategory" class="text-danger"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="add-product-new">
+                            <div class="row">
+                                <div class="col-sm-6 col-12">
+                                    <div class="mb-3">
+                                        <div class="add-newplus">
+                                            <label asp-for="Brand" class="form-label">@Html.SmartLocalize("Brand")</label>
+                                        </div>
+                                        <select asp-for="Brand" id="singleBrand" class="form-select searchableSelect" asp-items="@ViewBag.BrandDD as SelectList">
+                                            <option value="">@Html.SmartLocalize("Select")</option>
+
+                                        </select>
+                                        <span asp-validation-for="Brand" class="text-danger"></span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 col-12">
+                                    <div class="mb-3 list position-relative">
+                                        <label asp-for="ModelNo" class="form-label">@Html.SmartLocalize("Model No")</label>
+                                        <input asp-for="ModelNo" id="singleModelNo" type="text" class="form-control list">
+                                        <span asp-validation-for="ModelNo" class="text-danger"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-6 col-12">
+                                <div class="mb-3 list position-relative">
+                                    <label asp-for="PartNo" class="form-label mt-3">@Html.SmartLocalize("Part No")</label>
+                                    <input asp-for="PartNo" id="singlePartNo" type="text" class="form-control list mt-1">
+                                    <span asp-validation-for="PartNo" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6 col-12">
+                                <div class="list position-relative">
+                                    <label class="form-label">
+                                        <span class="me-3">@Html.SmartLocalize("Barcode")</span>
+                                        <span class="text-danger ms-1">*</span>
+
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="BarcodeType" id="singleBarcodeTypeSKU" type="radio" value="SKU" class="form-check-input" />
+                                            <label class="form-label" for="singleBarcodeTypeSKU">@Html.SmartLocalize("SKU")</label>
+                                        </div>
+
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="BarcodeType" id="singleBarcodeTypeEAN" type="radio" value="EAN" class="form-check-input" />
+                                            <label class="form-label" for="singleBarcodeTypeEAN">@Html.SmartLocalize("EAN")</label>
+                                        </div>
+
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="BarcodeType" id="singleBarcodeTypeUPC" type="radio" value="UPC" class="form-check-input" />
+                                            <label class="form-label" for="singleBarcodeTypeUPC">@Html.SmartLocalize("UPC")</label>
+                                        </div>
+
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="BarcodeType" id="singleBarcodeTypeISBN" type="radio" value="ISBN" class="form-check-input" />
+                                            <label class="form-label" for="singleBarcodeTypeISBN">@Html.SmartLocalize("ISBN")</label>
+                                        </div>
+                                    </label>
+                                    <input asp-for="Barcode" id="singleBarcode" type="text" class="form-control list">
+                                    <span asp-validation-for="Barcode" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div id="singleWeightDiv" class="col-sm-6 col-12">
+                                <div class="mb-3 list position-relative">
+                                    <label asp-for="Weight" class="form-label">@Html.SmartLocalize("Weight")</label>
+                                    <input asp-for="Weight" id="singleWeight" type="text" class="form-control list">
+                                    <span asp-validation-for="Weight" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6 col-12">
+                                <div class="mb-3">
+                                    <div class="add-newplus">
+                                        <label asp-for="Unit" class="form-label">@Html.SmartLocalize("Product")</label>
+                                    </div>
+                                    <select asp-for="Unit" id="singleUnit" class="form-select searchableSelect" asp-items="@ViewBag.UnitDD as SelectList">
+                                        <option value="">@Html.SmartLocalize("Select")</option>
+
+                                    </select>
+                                    <span asp-validation-for="Unit" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="mb-3">
+                                    <div class="add-newplus">
+                                        <label asp-for="AssetsType" class="form-label">@Html.SmartLocalize("Assets Type")</label>
+                                    </div>
+                                    <select asp-for="AssetsType" id="singleAssetsType" class="form-select searchableSelect" asp-items="@ViewBag.AssetTypeDD as SelectList">
+                                        <option value="">@Html.SmartLocalize("Select")</option>
+
+                                    </select>
+                                    <span asp-validation-for="AssetsType" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6 col-sm-6 col-12">
+                                <div class="mb-3">
+                                    <label asp-for="QuantityAlert" class="form-label">@Html.SmartLocalize("Quantity Alert")</label>
+                                    <input asp-for="QuantityAlert" id="singleQuantityAlert" type="number" class="form-control">
+                                    <span asp-validation-for="QuantityAlert" class="text-danger"></span>
+                                </div>
+                            </div>
+
+
+                            <div class="col-lg-6 col-sm-6 col-12">
+                                <div class="mb-3">
+                                    <label asp-for="Warranty" class="form-label">@Html.SmartLocalize("Warranty")</label>
+                                    <select asp-for="Warranty" id="singleWarranty" class="form-select searchableSelect" asp-items="@ViewBag.WarrantyDD as SelectList">
+                                        <option value="">@Html.SmartLocalize("Select")</option>
+
+                                    </select>
+                                    <span asp-validation-for="Warranty" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="TrackBatch" id="singleTrackBatch" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleTrackBatch">@Html.SmartLocalize("Batch")</label>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="IsActive" id="singleIsActive" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleIsActive">@Html.SmartLocalize("Is Active")</label>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="TraceManufacturingDate" id="singleTraceManufacturingDate" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleTraceManufacturingDate">@Html.SmartLocalize("Manufacturing Date")</label>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="TraceExpiryDate" id="singleTraceExpiryDate" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleTraceExpiryDate">@Html.SmartLocalize("Expiry Date")</label>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="SerialNumber" id="singleSerialNumber" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleSerialNumber">@Html.SmartLocalize("Serial Number")</label>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="HasSize" id="singleHasSize" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleHasSize">@Html.SmartLocalize("Size")</label>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-sm-6 col-12">
+                                <div class="form-check form-switch my-3">
+                                    <input asp-for="HasManufacturer" id="singleManufacturer" type="checkbox" class="form-check-input" />
+                                    <label class="form-check-label" for="singleManufacturer">@Html.SmartLocalize("Manufacturer")</label>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+                            <div class="col-lg-12 mt-2">
+                                <div class="accordion" id="descriptionAccordion1">
+                                    <div class="">
+                                        <h2 class="accordion-header" id="headingDescription">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDescription1" aria-expanded="false" aria-controls="collapseDescription1">
+
+
+                                                <i class="bi bi-file-earmark-text me-2"></i>@Html.SmartLocalize("Upload Your Images")
+
+                                                <small class="text-muted text-end ms-2">(@Html.SmartLocalize("Drag and drop or click to upload, then edit and crop as needed"))</small>
+
+
+                                            </button>
+                                        </h2>
+
+                                        <div id="collapseDescription1" class="accordion-collapse collapse" aria-labelledby="headingDescription" data-bs-parent="#descriptionAccordion1">
+                                            <div class="content-wrapper">
+                                                <div class="preview-container" id="previewContainer"></div>
+
+                                                <div class="upload-zone-wrapper" id="uploadZoneWrapper">
+                                                    <div class="upload-zone" id="uploadZone">
+
+                                                        <svg class="upload-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                                        </svg>
+                                                        <div class="upload-icon-wrapper">
+                                                            <i class="lucide lucide-cloud-upload upload-icon"></i>
+                                                        </div>
+                                                        <div class="upload-text">
+                                                            Drag & Drop your images here
+                                                        </div>
+                                                        <div class="upload-subtext">
+                                                            or <span class="browse-btn" id="browseBtn">browse</span> to choose files
+                                                        </div>
+                                                        <input type="file" id="fileInput" accept="image/*" multiple>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="upload-complete bg-body-highlight" id="uploadComplete">
+                                                <i class="lucide lucide-check-circle"></i>
+                                                Images uploaded successfully!
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-lg-12 mt-2">
+                                <div class="accordion" id="descriptionAccordion">
+                                    <div class="">
+                                        <h2 class="accordion-header" id="headingDescription">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDescription" aria-expanded="false" aria-controls="collapseDescription">
+                                                <i class="bi bi-file-earmark-text me-2"></i>@Html.SmartLocalize("Description") <small class="text-muted ms-2">(@Html.SmartLocalize("Maximum 60 Words"))</small>
+                                            </button>
+                                        </h2>
+                                        <div id="collapseDescription" class="accordion-collapse collapse" aria-labelledby="headingDescription" data-bs-parent="#descriptionAccordion">
+                                            <div class="accordion-body">
+                                                <div class="summer-description-box">
+                                                    <textarea asp-for="Description" id="singleDescription" class="tinymce form-control" data-tinymce="{}" rows="5" placeholder="@Html.SmartLocalize("Provide a concise and informative description of the asset...")"></textarea>
+                                                    <div class="d-flex justify-content-end mt-2">
+                                                        <small class="text-muted me-2" id="wordCounter">0 / 60 @Html.SmartLocalize("words")</small>
+                                                        <button type="button" class="btn btn-sm btn-outline-primary" onclick="clearDescription()">
+                                                            <i class="bi bi-x-circle me-1"></i>@Html.SmartLocalize("Clear")
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <script>
+
+                                document.getElementById('singleDescription').addEventListener('input', function() {
+                                    const words = this.value.trim().split(/\s+/).filter(word => word.length > 0).length;
+                                    document.getElementById('wordCounter').textContent = words + ' / 60 @Html.SmartLocalize("words")';
+                                    if (words > 60) {
+                                        this.classList.add('is-invalid');
+                                    } else {
+                                        this.classList.remove('is-invalid');
+                                    }
+                                });
+
+                                function clearDescription() {
+                                    document.getElementById('singleDescription').value = '';
+                                    document.getElementById('wordCounter').textContent = '0 / 60 @Html.SmartLocalize("words")';
+                                    document.getElementById('singleDescription').classList.remove('is-invalid');
+                                }
+                        </script>
+
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Section -->
+            <div class="accordion-item mb-4">
+                <h2 class="accordion-header" id="headingSpacingTwo">
+                    <div class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#SpacingTwo"
+                         aria-expanded="true" aria-controls="SpacingTwo">
+                        <div class="d-flex align-items-center justify-content-between flex-fill">
+                            <h5 class="d-flex align-items-center my-3">
+                                <div id="singlePriceAt">
+                                    <i data-feather="life-buoy" class="text-primary me-2"></i><span>@Html.SmartLocalize("Pricing")</span>
+                                </div>
+                            </h5>
+                        </div>
+                    </div>
+                </h2>
+
+                <div id="SpacingTwo" class="accordion-collapse collapse show" aria-labelledby="headingSpacingTwo">
+                    <div class="accordion-body">
+                        <div class="text-editor add-list add ">
+                            <div class="col-md-12">
+                                <div id="singleDiv1" class="p-3">
+                                    <div class="row">
+                                        <div class="col-lg-6 col-sm-6 col-12">
+                                            <div class="mb-3">
+                                                <label asp-for="SellingPrice" class="form-label">@Html.SmartLocalize("Selling Price (Excluding VAT)")</label>
+                                                <input asp-for="SellingPrice" id="singleSellingPrice" type="number" step="0.01" class="form-control">
+                                                <span asp-validation-for="SellingPrice" class="text-danger"></span>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6 col-sm-6 col-12">
+                                            <div class="mb-3">
+                                                <label asp-for="VATPercentage" class="form-label">@Html.SmartLocalize("VAT %")</label>
+                                                <select asp-for="VATPercentage" id="singleVATPercentage" class="form-select searchableSelect" asp-items="@ViewBag.VatDD as SelectList">
+                                                    <option value="">@Html.SmartLocalize("Select")</option>
+
+                                                </select>
+                                                <span asp-validation-for="VATPercentage" class="text-danger"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <button class="btn " type="button" data-bs-toggle="modal" data-bs-target="#advancedPricing">Set Advances Price</button>
+
+
+
+                @*<button class="btn " type="button" data-bs-toggle="modal" data-bs-target="#advancedPricing">Set Advances Pricffe</button>*@
+            </div>
+
+
+
+
+
+            @*<div class="accordion-item mb-4">
+                    <h2 class="accordion-header" id="headingSpacingFour">
+                        <div class="accordion-button collapsed " data-bs-toggle="collapse" data-bs-target="#SpacingFour"
+                             aria-expanded="true" aria-controls="SpacingFour">
+                            <div class="d-flex align-items-center justify-content-between flex-fill">
+                                <h5 class="d-flex align-items-center my-3">
+                                    <i data-feather="list" class="text-primary me-2"></i><span>@Html.SmartLocalize("Custom Fields")</span>
+                                </h5>
+                            </div>
+                        </div>
+                    </h2>
+                    <div id="SpacingFour" class="accordion-collapse collapse show" aria-labelledby="headingSpacingFour">
+                        <div class="accordion-body">
+                            <div class="mt-4">
+                                <div class="p-3  rounded d-flex align-items-center border mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="HasWarranties" id="singleWarranties" type="checkbox" class="form-check-input">
+                                            <label class="form-check-label" for="singleWarranties">@Html.SmartLocalize("Warranties")</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="HasManufacturer" id="singleManufacturer" type="checkbox" class="form-check-input">
+                                            <label class="form-check-label" for="singleManufacturer">@Html.SmartLocalize("Manufacturer")</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input asp-for="HasExpiry" id="singleExpiry" type="checkbox" class="form-check-input">
+                                            <label class="form-check-label" for="singleExpiry">@Html.SmartLocalize("Expiry")</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-sm-6 col-12">
+                                        <div class="mb-3">
+                                            <label asp-for="Warranty" class="form-label">@Html.SmartLocalize("Warranty")</label>
+                                            <select asp-for="Warranty" id="singleWarranty" class="form-select searchableSelect" asp-items="@ViewBag.WarrantyDD as SelectList">
+                                                <option value="">@Html.SmartLocalize("Select")</option>
+
+                                            </select>
+                                            <span asp-validation-for="Warranty" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6 col-12">
+                                        <div class="mb-3 add-product">
+                                            <label asp-for="Manufacturer" class="form-label">@Html.SmartLocalize("Manufacturer")</label>
+                                            <input asp-for="Manufacturer" id="singleManufacturerName" type="text" class="form-control">
+                                            <span asp-validation-for="Manufacturer" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-sm-6 col-12">
+                                        <div class="mb-3">
+                                            <label asp-for="ManufacturedDate" class="form-label">@Html.SmartLocalize("Manufactured Date")</label>
+                                            <div class="input-groupicon calender-input">
+                                                <input asp-for="ManufacturedDate" id="singleManufacturedDate" type="text" class="datetimepicker caiCon form-control" placeholder="dd/mm/yyyy">
+                                            </div>
+                                            <span asp-validation-for="ManufacturedDate" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6 col-12">
+                                        <div class="mb-3">
+                                            <label asp-for="ExpiryDate" class="form-label">@Html.SmartLocalize("Expiry On")</label>
+                                            <div class="input-groupicon calender-input">
+                                                <input asp-for="ExpiryDate" id="singleExpiryDate" type="text" class="datetimepicker caiCon form-control" placeholder="dd/mm/yyyy">
+                                            </div>
+                                            <span asp-validation-for="ExpiryDate" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>*@
+
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary me-2">@Html.SmartLocalize("Save Product")</button>
+                <button type="reset" class="btn btn-secondary">@Html.SmartLocalize("Reset")</button>
+            </div>
+        </div>
+
+    </div>
+</form>
+
+
+
+
+<div class="modal fade" id="advancedPricing" tabindex="-1" aria-labelledby="advancedPricingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="advancedPricingModalLabel">@Html.SmartLocalize("Advanced Price")</h5>
+                <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <!-- Special Price Section -->
+                    <div class="col-12 mb-4">
+                        <h6 class="mb-3 text-primary">
+                            <i class="bi bi-tag-fill me-2"></i>@Html.SmartLocalize("Special Pricing")
+                        </h6>
+                        <div class="row">
+                            <div class="col-md-6 col-sm-12">
+                                <div class="mb-3">
+                                    <label class="form-label">@Html.SmartLocalize("Special Price")</label>
+                                    <input class="form-control" id="specialPrice" type="number" step="0.01" placeholder="0.00" />
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <div class="mb-3">
+                                    <label class="form-label">@Html.SmartLocalize("Customer Group")</label>
+                                    <select class="form-select searchableSelect1" id="customerGroup" asp-items="@ViewBag.WarrantyDD as SelectList">
+                                        <option value="0">@Html.SmartLocalize("All Groups")</option>
+                                     
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <div class="mb-3">
+                                    <label class="form-label">@Html.SmartLocalize("Start Date")</label>
+                                    <input class="form-control datetimepicker" id="specialPriceStartDate" type="text" placeholder="dd/mm/yyyy hour : minute" data-options='{"enableTime":true,"dateFormat":"d/m/y H:i","disableMobile":true}' />
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <div class="mb-3">
+                                    <label class="form-label">@Html.SmartLocalize("End Date")</label>
+                                    <input class="form-control datetimepicker" id="specialPriceEndDate" type="text" placeholder="dd/mm/yyyy hour : minute" data-options='{"enableTime":true,"dateFormat":"d/m/y H:i","disableMobile":true}' />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tier Pricing Section -->
+                    <div class="col-12">
+                        <h6 class="mb-3 text-primary">
+                            <i class="bi bi-layers-fill me-2"></i>@Html.SmartLocalize("Tier Pricing")
+                        </h6>
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-hover" id="tierPricingTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th width="22%">@Html.SmartLocalize("Customer Group")</th>
+                                        <th width="15%">@Html.SmartLocalize("Min Qty")</th>
+                                        <th width="15%">@Html.SmartLocalize("Max Qty")</th>
+                                        <th width="18%">@Html.SmartLocalize("Type")</th>
+                                        <th width="18%">@Html.SmartLocalize("Value")</th>
+                                        <th width="12%" class="text-center">@Html.SmartLocalize("Action")</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tierPricingBody">
+                                    <!-- Rows will be added dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <button class="btn btn-primary btn-sm mt-2" type="button" id="addTierPriceBtn">
+                            <i class="bi bi-plus-circle me-1"></i>@Html.SmartLocalize("Add Tier Price")
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline-secondary" type="button" data-bs-dismiss="modal">
+                    <i class="bi bi-x-circle me-1"></i>@Html.SmartLocalize("Cancel")
+                </button>
+                <button class="btn btn-primary" type="button" id="saveAdvancedPricing" data-bs-dismiss="modal">
+                    <i class="bi bi-check-circle me-1"></i>@Html.SmartLocalize("Save")
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+<div class="modal" id="cropModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">
+                <i class="lucide lucide-crop"></i>
+                Edit & Crop Image
+            </h2>
+            <button class="close-btn" id="closeModal">
+                <i class="lucide lucide-x"></i>
+            </button>
+        </div>
+
+        <div class="crop-controls">
+            <div class="control-group">
+                <label class="control-label">
+                    <i class="lucide lucide-ruler"></i>
+                    Width (px)
+                </label>
+                <input type="number" class="control-input" id="cropWidth" min="1" value="400">
+            </div>
+            <div class="control-group">
+                <label class="control-label">
+                    <i class="lucide lucide-ruler"></i>
+                    Height (px)
+                </label>
+                <input type="number" class="control-input" id="cropHeight" min="1" value="400">
+            </div>
+        </div>
+
+        <div class="control-group">
+            <label class="control-label">
+                <i class="lucide lucide-maximize-2"></i>
+                Image Fit
+            </label>
+            <div class="fit-options">
+                <button class="fit-btn active" data-fit="contain">
+                    <i class="lucide lucide-square-dashed-bottom"></i>
+                    Contain
+                </button>
+                <button class="fit-btn" data-fit="cover">
+                    <i class="lucide lucide-expand"></i>
+                    Cover
+                </button>
+                <button class="fit-btn" data-fit="fill">
+                    <i class="lucide lucide-maximize"></i>
+                    Fill
+                </button>
+            </div>
+        </div>
+
+        <div class="crop-container">
+            <img id="cropImage" class="crop-image" src="" alt="Crop preview">
+        </div>
+
+        <canvas id="previewCanvas" class="canvas-preview"></canvas>
+
+        <div class="modal-actions">
+            <button class="action-btn secondary" id="cancelCrop">
+                <i class="lucide lucide-x"></i>
+                Cancel
+            </button>
+            <button class="action-btn primary" id="applyCrop">
+                <i class="lucide lucide-check"></i>
+                Apply & Save
+            </button>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<script>
+
+
+
+
+
+
+
+
+    const uploadZone = document.getElementById('uploadZone');
+    const uploadZoneWrapper = document.getElementById('uploadZoneWrapper');
+    const fileInput = document.getElementById('fileInput');
+    const browseBtn = document.getElementById('browseBtn');
+    const previewContainer = document.getElementById('previewContainer');
+    const uploadComplete = document.getElementById('uploadComplete');
+    const cropModal = document.getElementById('cropModal');
+    const cropImage = document.getElementById('cropImage');
+    const previewCanvas = document.getElementById('previewCanvas');
+    const cropWidth = document.getElementById('cropWidth');
+    const cropHeight = document.getElementById('cropHeight');
+    const fitButtons = document.querySelectorAll('.fit-btn');
+
+    let files = [];
+    let currentEditIndex = -1;
+    let currentFit = 'contain';
+
+    // Update upload zone size based on files
+    function updateUploadZoneSize() {
+        if (files.length > 0) {
+            uploadZoneWrapper.classList.add('has-images');
+        } else {
+            uploadZoneWrapper.classList.remove('has-images');
+        }
+    }
+
+    // Click to browse
+    uploadZone.addEventListener('click', () => fileInput.click());
+    browseBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        fileInput.click();
+    });
+
+    // Drag and drop events
+    uploadZone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        uploadZone.classList.add('drag-over');
+    });
+
+    uploadZone.addEventListener('dragleave', () => {
+        uploadZone.classList.remove('drag-over');
+    });
+
+    uploadZone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        uploadZone.classList.remove('drag-over');
+
+        const droppedFiles = Array.from(e.dataTransfer.files).filter(
+            file => file.type.startsWith('image/')
+        );
+
+        handleFiles(droppedFiles);
+    });
+
+    // File input change
+    fileInput.addEventListener('change', (e) => {
+        handleFiles(Array.from(e.target.files));
+    });
+
+    function handleFiles(newFiles) {
+        files = [...files, ...newFiles];
+        renderPreviews();
+        updateUploadZoneSize();
+        simulateUpload();
+    }
+
+    function renderPreviews() {
+        previewContainer.innerHTML = '';
+
+        files.forEach((file, index) => {
+            const reader = new FileReader();
+
+            reader.onload = (e) => {
+                const previewItem = document.createElement('div');
+                previewItem.className = 'preview-item';
+                previewItem.innerHTML = `
+            <img src="${e.target.result}" alt="${file.name}">
+                <div class="preview-overlay">
+                    <div class="file-name">${file.name}</div>
+
+                    <button class="overlay-btn remove" onclick="removeFile(${index})">
+                        <i class="lucide lucide-trash-2"></i>
+                        Remove
+                    </button>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-${index}"></div>
+                </div>
+                `;
+                previewContainer.appendChild(previewItem);
+            };
+
+            reader.readAsDataURL(file);
+        });
+    }
+
+    //        <button class="overlay-btn" onclick="editImage(${index})">
+    //    <i class="lucide lucide-edit"></i>
+    //    Edit
+    //</button>
+    //<button class="overlay-btn" onclick="viewImage(${index})">
+    //    <i class="lucide lucide-eye"></i>
+    //    Preview
+    //</button>
+
+    function removeFile(index) {
+        files.splice(index, 1);
+        renderPreviews();
+        updateUploadZoneSize();
+
+        if (files.length === 0) {
+            uploadComplete.classList.remove('show');
+        }
+    }
+
+    function editImage(index) {
+        currentEditIndex = index;
+        const file = files[index];
+        const reader = new FileReader();
+
+        reader.onload = (e) => {
+            cropImage.src = e.target.result;
+            cropModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            updatePreview();
+        };
+
+        reader.readAsDataURL(file);
+    }
+
+    function viewImage(index) {
+        const file = files[index];
+        const reader = new FileReader();
+
+        reader.onload = (e) => {
+            const imageUrl = e.target.result;
+            const previewWindow = document.createElement('div');
+            previewWindow.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(0, 0, 0, 0.95);
+                z-index: 10000;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+                `;
+
+            previewWindow.innerHTML = `
+                <img src="${imageUrl}" style="max-width: 100%; max-height: 100%; object-fit: contain;" alt="${file.name}">
+                    <button style="
+                            position: absolute;
+                            top: 20px;
+                            right: 20px;
+                            background: white;
+                            border: none;
+                            width: 40px;
+                            height: 40px;
+                            border-radius: 50%;
+                            cursor: pointer;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            font-size: 24px;
+                            color: #1f2937;
+                        " onclick="this.parentElement.remove()">×</button>
+                    `;
+
+            document.body.appendChild(previewWindow);
+            previewWindow.addEventListener('click', (e) => {
+                if (e.target === previewWindow) {
+                    previewWindow.remove();
+                }
+            });
+        };
+
+        reader.readAsDataURL(file);
+    }
+
+    // Fit button handlers
+    fitButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            fitButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentFit = btn.dataset.fit;
+            updatePreview();
+        });
+    });
+
+    // Input handlers
+    cropWidth.addEventListener('input', updatePreview);
+    cropHeight.addEventListener('input', updatePreview);
+
+    function updatePreview() {
+        const img = cropImage;
+        if (!img.src) return;
+
+        const width = parseInt(cropWidth.value) || 400;
+        const height = parseInt(cropHeight.value) || 400;
+
+        previewCanvas.width = width;
+        previewCanvas.height = height;
+        const ctx = previewCanvas.getContext('2d');
+
+        // Clear canvas
+        ctx.fillStyle = '#f3f4f6';
+        ctx.fillRect(0, 0, width, height);
+
+        // Wait for image to load
+        if (img.complete && img.naturalWidth > 0) {
+            drawImageWithFit(ctx, img, width, height);
+        } else {
+            img.onload = () => drawImageWithFit(ctx, img, width, height);
+        }
+    }
+
+    function drawImageWithFit(ctx, img, canvasWidth, canvasHeight) {
+        const imgRatio = img.naturalWidth / img.naturalHeight;
+        const canvasRatio = canvasWidth / canvasHeight;
+
+        let drawWidth, drawHeight, offsetX, offsetY;
+
+        if (currentFit === 'contain') {
+            if (imgRatio > canvasRatio) {
+                drawWidth = canvasWidth;
+                drawHeight = canvasWidth / imgRatio;
+                offsetX = 0;
+                offsetY = (canvasHeight - drawHeight) / 2;
+            } else {
+                drawHeight = canvasHeight;
+                drawWidth = canvasHeight * imgRatio;
+                offsetX = (canvasWidth - drawWidth) / 2;
+                offsetY = 0;
+            }
+        } else if (currentFit === 'cover') {
+            if (imgRatio > canvasRatio) {
+                drawHeight = canvasHeight;
+                drawWidth = canvasHeight * imgRatio;
+                offsetX = (canvasWidth - drawWidth) / 2;
+                offsetY = 0;
+            } else {
+                drawWidth = canvasWidth;
+                drawHeight = canvasWidth / imgRatio;
+                offsetX = 0;
+                offsetY = (canvasHeight - drawHeight) / 2;
+            }
+        } else { // fill
+            drawWidth = canvasWidth;
+            drawHeight = canvasHeight;
+            offsetX = 0;
+            offsetY = 0;
+        }
+
+        ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
+    }
+
+    // Modal handlers
+    document.getElementById('closeModal').addEventListener('click', () => {
+        cropModal.classList.remove('active');
+        document.body.style.overflow = '';
+    });
+
+    document.getElementById('cancelCrop').addEventListener('click', () => {
+        cropModal.classList.remove('active');
+        document.body.style.overflow = '';
+    });
+
+    document.getElementById('applyCrop').addEventListener('click', () => {
+        previewCanvas.toBlob((blob) => {
+            const file = new File([blob], files[currentEditIndex].name, { type: 'image/png' });
+            files[currentEditIndex] = file;
+            renderPreviews();
+            cropModal.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // Close modal on escape key
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && cropModal.classList.contains('active')) {
+            cropModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    });
+
+    function simulateUpload() {
+        uploadComplete.classList.remove('show');
+
+        files.forEach((file, index) => {
+            let progress = 0;
+            const progressFill = document.getElementById(`progress-${index}`);
+
+            const interval = setInterval(() => {
+                progress += Math.random() * 30;
+
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(interval);
+
+                    if (index === files.length - 1) {
+                        setTimeout(() => {
+                            uploadComplete.classList.add('show');
+                        }, 300);
+                    }
+                }
+
+                if (progressFill) {
+                    progressFill.style.width = progress + '%';
+                }
+            }, 200);
+        });
+    }
+
+    // Make functions available globally
+    window.removeFile = removeFile;
+    window.editImage = editImage;
+    window.viewImage = viewImage;
+
+
+
+
+
+
+
+</script>
+
+
+
+
+<script>
+    // Tier Pricing Management
+    let tierPriceIndex = 0;
+
+    // Add event listener after DOM is loaded
+    document.addEventListener('DOMContentLoaded', function () {
+        const addBtn = document.getElementById('addTierPriceBtn');
+        if (addBtn) {
+            addBtn.addEventListener('click', function () {
+                addTierPriceRow();
+            });
+        }
+    });
+
+    function addTierPriceRow(data = {}) {
+        const tbody = document.getElementById('tierPricingBody');
+        if (!tbody) return;
+
+        const row = document.createElement('tr');
+        row.innerHTML = `
+            <td>
+                <select class="form-select form-select-sm tier-customer-group searchableSelect1" required >
+                    <option value="0">All Groups</option>
+                   
+                </select>
+            </td>
+            <td>
+                <input class="form-control form-control-sm tier-min-qty" type="number" min="1" placeholder="1" value="${data.MinQuantity || ''}" required />
+            </td>
+            <td>
+                <input class="form-control form-control-sm tier-max-qty" type="number" min="1" placeholder="100" value="${data.MaxQuantity || ''}" />
+            </td>
+            <td>
+                <select class="form-select form-select-sm tier-price-type searchableSelect1" required>
+                  
+                </select>
+            </td>
+            <td>
+                <input class="form-control form-control-sm tier-value" type="number" step="0.01" min="0" placeholder="0.00" value="${data.Value || ''}" required />
+            </td>
+            <td class="text-center">
+                <button type="button" class="btn btn-sm btn-danger" onclick="removeTierPriceRow(this)">
+                    <i class="bi bi-trash"></i>
+                </button>
+            </td>
+        `;
+        tbody.appendChild(row);
+        $(row).find('.searchableSelect1').select2({
+            dropdownParent: $('#advancedPricing'),
+            width: '100%'
+        });
+
+        GetDD();
+
+        tierPriceIndex++;
+    }
+
+    function removeTierPriceRow(btn) {
+        btn.closest('tr').remove();
+    }
+
+
+    //#region Get DD
+    function GetDD() {
+        $.ajax({
+            url: '/SingleProduct/GetDD',
+            type: 'GET',
+            success: function (data) {
+                // Populate all .calculationTypeDD dropdowns
+                document.querySelectorAll('.tier-price-type').forEach(select => {
+                    select.innerHTML = '<option value="">Select Type</option>';
+                    data.calculationTypes.forEach(item => {
+                        select.innerHTML += `<option value="${item.id}">${item.name}</option>`;
+                    });
+                });
+
+                // Populate all .customerDD dropdowns
+                document.querySelectorAll('.tier-customer-group').forEach(select => {
+                    select.innerHTML = '<option value="">Select Customer</option>';
+                    data.customer.forEach(item => {
+                        select.innerHTML += `<option value="${item.id}">${item.name}</option>`;
+                    });
+                });
+
+              
+            }
+        });
+    }
+    //#endregion
+
+</script>
+
+
+
+
+
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

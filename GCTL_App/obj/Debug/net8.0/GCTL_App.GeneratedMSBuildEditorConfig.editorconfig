@@ -1,0 +1,1841 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = GCTL_App
+build_property.RootNamespace = GCTL_App
+build_property.ProjectDir = D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL_App\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = true
+build_property.MSBuildProjectDirectory = D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL_App
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AccessPermission/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjZXNzUGVybWlzc2lvblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/EmailOtpPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxFbWFpbE90cFBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/ForceChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3JjZUNoYW5nZVBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/LockScreenPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2NrU2NyZWVuUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/ResetPasswordPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Account/TwoStepPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxUd29TdGVwUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ActionLogException/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aW9uTG9nRXhjZXB0aW9uXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ActionLog/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aW9uTG9nXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddJournal/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkSm91cm5hbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddJournal/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkSm91cm5hbFxfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddMainAccount/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTWFpbkFjY291bnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddShift/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkU2hpZnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddShift/_EditShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkU2hpZnRcX0VkaXRTaGlmdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddShift/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkU2hpZnRcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddShift/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkU2hpZnRcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddSubAccount/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkU3ViQWNjb3VudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddTeams/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkVGVhbXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddTeams/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkVGVhbXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AddTeams/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkVGVhbXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdminDashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5EYXNoYm9hcmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdminDashboard/_EmployeeAbsenceAndStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5EYXNoYm9hcmRcX0VtcGxveWVlQWJzZW5jZUFuZFN0YXR1cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdminDashboard/_EmployeeAverageAttendance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5EYXNoYm9hcmRcX0VtcGxveWVlQXZlcmFnZUF0dGVuZGFuY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdminDashboard/_EmployeeDepartmentAndBestEmployee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5EYXNoYm9hcmRcX0VtcGxveWVlRGVwYXJ0bWVudEFuZEJlc3RFbXBsb3llZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdminDashboard/_EmployeeLocationAndOverall.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5EYXNoYm9hcmRcX0VtcGxveWVlTG9jYXRpb25BbmRPdmVyYWxsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdminDashboard/_TotalRelatedEmployee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5EYXNoYm9hcmRcX1RvdGFsUmVsYXRlZEVtcGxveWVlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AdvancedApproval/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWR2YW5jZWRBcHByb3ZhbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ApprovalMatrix/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwcm92YWxNYXRyaXhcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ApprovalSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwcm92YWxTZXR0aW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ApprovalSettings/_ApprovalSettingsTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwcm92YWxTZXR0aW5nc1xfQXBwcm92YWxTZXR0aW5nc1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ApprovalSettings/_editApprovalSettings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwcm92YWxTZXR0aW5nc1xfZWRpdEFwcHJvdmFsU2V0dGluZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignDefaultShift/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduRGVmYXVsdFNoaWZ0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignDefaultShift/_ConfirmEditModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduRGVmYXVsdFNoaWZ0XF9Db25maXJtRWRpdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignDefaultShift/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduRGVmYXVsdFNoaWZ0XF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignDefaultShift/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduRGVmYXVsdFNoaWZ0XF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignSpiralPattern/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduU3BpcmFsUGF0dGVyblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignSpiralPattern/_EditSpiralPattern.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduU3BpcmFsUGF0dGVyblxfRWRpdFNwaXJhbFBhdHRlcm4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignSpiralPattern/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduU3BpcmFsUGF0dGVyblxfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignSpiralPattern/_SpiralPatternDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduU3BpcmFsUGF0dGVyblxfU3BpcmFsUGF0dGVybkRldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AssignSpiralPattern/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNzaWduU3BpcmFsUGF0dGVyblxfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AttendancePolicy/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXR0ZW5kYW5jZVBvbGljeVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AvailabilityReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXZhaWxhYmlsaXR5UmVwb3J0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/AvailabilityReport/Index1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXZhaWxhYmlsaXR5UmVwb3J0XEluZGV4MS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BankPayment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFua1BheW1lbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BankReceipt/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFua1JlY2VpcHRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BloodGroups/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmxvb2RHcm91cHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BloodGroups/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmxvb2RHcm91cHNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BloodGroups/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmxvb2RHcm91cHNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BranchSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmNoU2V0dGluZ3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BranchSettings/_BranchEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmNoU2V0dGluZ3NcX0JyYW5jaEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/BranchSettings/_BranchedTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJhbmNoU2V0dGluZ3NcX0JyYW5jaGVkVGFibGVMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CashPayment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzaFBheW1lbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CashReceipt/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzaFJlY2VpcHRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ChallanDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhbGxhbkRldGFpbHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ChallanDetails/_ShipmentSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhbGxhbkRldGFpbHNcX1NoaXBtZW50U2lkZWJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ChallanList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhbGxhbkxpc3RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Challan/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhbGxhblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ChartOfAccount/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhcnRPZkFjY291bnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ClaimApproval/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhaW1BcHByb3ZhbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CompanySettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVNldHRpbmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CompanySettings/_editOrganizationSettings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVNldHRpbmdzXF9lZGl0T3JnYW5pemF0aW9uU2V0dGluZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CompanySettings/_organizationTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVNldHRpbmdzXF9vcmdhbml6YXRpb25UYWJsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CompanyType/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVR5cGVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ContraEntry/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udHJhRW50cnlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Countrys/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291bnRyeXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Countrys/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291bnRyeXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Countrys/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291bnRyeXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateJobs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlSm9ic1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateJobs/_PartialModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlSm9ic1xfUGFydGlhbE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateLead/index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlTGVhZFxpbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateLead/_companyView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlTGVhZFxfY29tcGFueVZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateLead/_createLeadPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlTGVhZFxfY3JlYXRlTGVhZFBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateLead/_person.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlTGVhZFxfcGVyc29uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateNewFile/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlTmV3RmlsZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_addFortMonthlyShift.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfYWRkRm9ydE1vbnRobHlTaGlmdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_addShift.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfYWRkU2hpZnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_editShift.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfZWRpdFNoaWZ0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_FortnightlyTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfRm9ydG5pZ2h0bHlUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_MonthlyTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfTW9udGhseVRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CreateSpiralPattern/_WeeklyTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXRlU3BpcmFsUGF0dGVyblxfV2Vla2x5VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/CRM/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1JNXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Currencys/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VycmVuY3lzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Currencys/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VycmVuY3lzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Currencys/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VycmVuY3lzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_branch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF9icmFuY2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_branchOffcanvas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF9icmFuY2hPZmZjYW52YXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_customer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF9jdXN0b21lci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_indexModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF9pbmRleE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_shipping.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF9zaGlwcGluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_shippingOffcanvas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF9zaGlwcGluZ09mZmNhbnZhcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF90YWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_warehouse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF93YXJlaG91c2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Customers/_warehouseOffcanvas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJzXF93YXJlaG91c2VPZmZjYW52YXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyIndividualReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlJbmRpdmlkdWFsUmVwb3J0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyIndividualReport/_reportForIndividualAttendenceTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlJbmRpdmlkdWFsUmVwb3J0XF9yZXBvcnRGb3JJbmRpdmlkdWFsQXR0ZW5kZW5jZVRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReportForAll/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRGb3JBbGxcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReportForAll/_reportForAllAttendence.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRGb3JBbGxcX3JlcG9ydEZvckFsbEF0dGVuZGVuY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReport/IndividualReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRcSW5kaXZpZHVhbFJlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReport/ReportForAll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRcUmVwb3J0Rm9yQWxsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReport/_IndividualReportPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRcX0luZGl2aWR1YWxSZXBvcnRQYXJ0aWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DailyReport/_ReportForAllPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFpbHlSZXBvcnRcX1JlcG9ydEZvckFsbFBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Degrees/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVncmVlc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Degrees/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVncmVlc1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Degrees/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVncmVlc1xfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DepartmentSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFNldHRpbmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DepartmentSettings/_DepartmentEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFNldHRpbmdzXF9EZXBhcnRtZW50RWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DepartmentSettings/_DepartmentTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFNldHRpbmdzXF9EZXBhcnRtZW50VGFibGVMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Departments/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Departments/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Departments/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DesignationSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVzaWduYXRpb25TZXR0aW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DesignationSettings/_DesignationEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVzaWduYXRpb25TZXR0aW5nc1xfRGVzaWduYXRpb25FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/DesignationSettings/_DesignationSettingTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVzaWduYXRpb25TZXR0aW5nc1xfRGVzaWduYXRpb25TZXR0aW5nVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Designations/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVzaWduYXRpb25zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Designations/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVzaWduYXRpb25zXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Designations/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVzaWduYXRpb25zXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EducationBoards/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRWR1Y2F0aW9uQm9hcmRzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EducationBoards/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRWR1Y2F0aW9uQm9hcmRzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EducationBoards/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRWR1Y2F0aW9uQm9hcmRzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EducationLevels/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRWR1Y2F0aW9uTGV2ZWxzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EducationLevels/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRWR1Y2F0aW9uTGV2ZWxzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EducationLevels/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRWR1Y2F0aW9uTGV2ZWxzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmailSetting/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1haWxTZXR0aW5nXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmailSetting/_EmailSettingEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1haWxTZXR0aW5nXF9FbWFpbFNldHRpbmdFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmailSetting/_EmailSettingsTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1haWxTZXR0aW5nXF9FbWFpbFNldHRpbmdzVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpAllowanceOrganization/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wQWxsb3dhbmNlT3JnYW5pemF0aW9uXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpAllowanceOrganization/_Save.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wQWxsb3dhbmNlT3JnYW5pemF0aW9uXF9TYXZlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpAllowanceOrganization/_TableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wQWxsb3dhbmNlT3JnYW5pemF0aW9uXF9UYWJsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeAdditional/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVBZGRpdGlvbmFsXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeAdvanced/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVBZHZhbmNlZFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeAllowance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVBbGxvd2FuY2VcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeBenifit/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVCZW5pZml0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeClaim/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVDbGFpbVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeContact/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVDb250YWN0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVEZXRhaWxzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeEducation/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVFZHVjYXRpb25cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeFamily/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVGYW1pbHlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVMaXN0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeOfficial/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVPZmZpY2lhbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeePersonal/Index - Copy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVQZXJzb25hbFxJbmRleCAtIENvcHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeePersonal/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVQZXJzb25hbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeResignApproval/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVSZXNpZ25BcHByb3ZhbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeResign/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVSZXNpZ25cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeSalary/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVTYWxhcnlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeesAttendance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVzQXR0ZW5kYW5jZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeesAttendance/_AttendanceStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVzQXR0ZW5kYW5jZVxfQXR0ZW5kYW5jZVN0YXR1cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeesAttendance/_EmployeeTotalReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVzQXR0ZW5kYW5jZVxfRW1wbG95ZWVUb3RhbFJlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeesAttendance/_MonthlyAttendanceStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVzQXR0ZW5kYW5jZVxfTW9udGhseUF0dGVuZGFuY2VTdGF0dXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeShiftView/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVTaGlmdFZpZXdcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeShiftView/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVTaGlmdFZpZXdcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTeminationApprove/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUZW1pbmF0aW9uQXBwcm92ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTemination/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUZW1pbmF0aW9uXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTerminationApproval/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUZXJtaW5hdGlvbkFwcHJvdmFsXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTermination/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUZXJtaW5hdGlvblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTraining/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUcmFpbmluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTransferManagement/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUcmFuc2Zlck1hbmFnZW1lbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTransferManagement/_AddEmployeTransfer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUcmFuc2Zlck1hbmFnZW1lbnRcX0FkZEVtcGxveWVUcmFuc2Zlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTransferManagement/_BreadCrumLeaveReq.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUcmFuc2Zlck1hbmFnZW1lbnRcX0JyZWFkQ3J1bUxlYXZlUmVxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTransferManagement/_EditEmployeTransfer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUcmFuc2Zlck1hbmFnZW1lbnRcX0VkaXRFbXBsb3llVHJhbnNmZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTransferManagement/_EmployeeTransferTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUcmFuc2Zlck1hbmFnZW1lbnRcX0VtcGxveWVlVHJhbnNmZXJUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTypes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUeXBlc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTypes/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUeXBlc1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmployeeTypes/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVUeXBlc1xfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmploymentNatures/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95bWVudE5hdHVyZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmploymentNatures/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95bWVudE5hdHVyZXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmploymentNatures/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95bWVudE5hdHVyZXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpTransferApprovar/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wVHJhbnNmZXJBcHByb3ZhclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpTransferApprovar/_BreadCrumPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wVHJhbnNmZXJBcHByb3ZhclxfQnJlYWRDcnVtUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpTransferApprovar/_EditEmpTransferApproval.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wVHJhbnNmZXJBcHByb3ZhclxfRWRpdEVtcFRyYW5zZmVyQXBwcm92YWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpTransferApprovar/_EmpTransferApprovalTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wVHJhbnNmZXJBcHByb3ZhclxfRW1wVHJhbnNmZXJBcHByb3ZhbFRhYmxlTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/EmpTransferApprovar/_EmpTransferListTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wVHJhbnNmZXJBcHByb3ZhclxfRW1wVHJhbnNmZXJMaXN0VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/FieldCalender/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmllbGRDYWxlbmRlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Genders/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VuZGVyc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Genders/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VuZGVyc1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Genders/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VuZGVyc1xfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Grades/Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3JhZGVzXEZvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Grades/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3JhZGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Grades/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3JhZGVzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/HolidaySettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9saWRheVNldHRpbmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/HolidaySettings/_editHolidaysSettings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9saWRheVNldHRpbmdzXF9lZGl0SG9saWRheXNTZXR0aW5ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/HolidaySettings/_HolidaysListTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9saWRheVNldHRpbmdzXF9Ib2xpZGF5c0xpc3RUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/IncrementApprove/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5jcmVtZW50QXBwcm92ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/IncrementList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5jcmVtZW50TGlzdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Increment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5jcmVtZW50XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/InventoryDashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5RGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/InventoryReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5UmVwb3J0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Inventory/Adjustment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5XEFkanVzdG1lbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Inventory/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5XERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Inventory/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Inventory/Reports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5XFJlcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Inventory/Transactions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZW50b3J5XFRyYW5zYWN0aW9ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/InvoiceDetails/Index - Copy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52b2ljZURldGFpbHNcSW5kZXggLSBDb3B5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/InvoiceDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52b2ljZURldGFpbHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/InvoiceDetails/_InvoiceSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52b2ljZURldGFpbHNcX0ludm9pY2VTaWRlYmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/InvoiceList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52b2ljZUxpc3RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Invoice/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52b2ljZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/JobDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm9iRGV0YWlsc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/JobLists/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm9iTGlzdHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/JobTypes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm9iVHlwZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/JobTypes/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm9iVHlwZXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/JobTypes/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm9iVHlwZXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LanguageSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFuZ3VhZ2VTZXR0aW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Language/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFuZ3VhZ2VcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Language/TranslateToMultipleInd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFuZ3VhZ2VcVHJhbnNsYXRlVG9NdWx0aXBsZUluZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LayoutManagement/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGF5b3V0TWFuYWdlbWVudFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LayoutManagement/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGF5b3V0TWFuYWdlbWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadActivityTypes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZEFjdGl2aXR5VHlwZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadActivityTypes/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZEFjdGl2aXR5VHlwZXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadActivityTypes/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZEFjdGl2aXR5VHlwZXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZERldGFpbHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadsActivities/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZHNBY3Rpdml0aWVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadSources/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZFNvdXJjZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadSources/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZFNvdXJjZXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadSources/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZFNvdXJjZXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadStatuses/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZFN0YXR1c2VzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadStatuses/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZFN0YXR1c2VzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeadStatuses/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhZFN0YXR1c2VzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/LeaveRequestEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcTGVhdmVSZXF1ZXN0RW1haWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/_BreadCrumPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcX0JyZWFkQ3J1bVBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/_EditLeaveApproval.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcX0VkaXRMZWF2ZUFwcHJvdmFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/_LaeveDisplay.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcX0xhZXZlRGlzcGxheS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/_LeaveApprovalTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcX0xlYXZlQXBwcm92YWxUYWJsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveApprovalDecline/_LeaveListTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVBcHByb3ZhbERlY2xpbmVcX0xlYXZlTGlzdFRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveBalance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVCYWxhbmNlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveHistory/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVIaXN0b3J5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/LeaveRequestEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XExlYXZlUmVxdWVzdEVtYWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/_AddLeaveForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XF9BZGRMZWF2ZUZvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/_BreadCrumLeaveReq.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XF9CcmVhZENydW1MZWF2ZVJlcS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/_EditLeaveForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XF9FZGl0TGVhdmVGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/_LeaveRequestTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XF9MZWF2ZVJlcXVlc3RUYWJsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveRequest/_LeaveStatusDisplay.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVSZXF1ZXN0XF9MZWF2ZVN0YXR1c0Rpc3BsYXkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVTZXR0aW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LeaveSettings/_AddNewLeaveForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVhdmVTZXR0aW5nc1xfQWRkTmV3TGVhdmVGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LicenceType/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGljZW5jZVR5cGVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LicenceType/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGljZW5jZVR5cGVcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LicenceType/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGljZW5jZVR5cGVcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LocalizationSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9jYWxpemF0aW9uU2V0dGluZ3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LocalizationSettings/_localizationEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9jYWxpemF0aW9uU2V0dGluZ3NcX2xvY2FsaXphdGlvbkVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/LocalizationSettings/_localizationListTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9jYWxpemF0aW9uU2V0dGluZ3NcX2xvY2FsaXphdGlvbkxpc3RUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ManualAttendence/Index - Copy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFudWFsQXR0ZW5kZW5jZVxJbmRleCAtIENvcHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ManualAttendence/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFudWFsQXR0ZW5kZW5jZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Maps/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFwc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MaritalStatus/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFyaXRhbFN0YXR1c1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MaritalStatus/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFyaXRhbFN0YXR1c1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MaritalStatus/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFyaXRhbFN0YXR1c1xfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MasterSetupCategory/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyU2V0dXBDYXRlZ29yeVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MasterSetup/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyU2V0dXBcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MasterSetup/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyU2V0dXBcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MasterSetup/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyU2V0dXBcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MenuTabs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVudVRhYnNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MenuTabs/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVudVRhYnNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MenuTabs/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVudVRhYnNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MonthlyIndividualReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW9udGhseUluZGl2aWR1YWxSZXBvcnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MonthlyReportForAll/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW9udGhseVJlcG9ydEZvckFsbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MonthlyReportForAll/_monthlyEmployeeAllReportTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW9udGhseVJlcG9ydEZvckFsbFxfbW9udGhseUVtcGxveWVlQWxsUmVwb3J0VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MonthlyReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW9udGhseVJlcG9ydFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MonthlyReport/IndividualReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW9udGhseVJlcG9ydFxJbmRpdmlkdWFsUmVwb3J0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MonthlyReport/ReportForAll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW9udGhseVJlcG9ydFxSZXBvcnRGb3JBbGwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MovementForAllReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92ZW1lbnRGb3JBbGxSZXBvcnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MovementIndividualReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92ZW1lbnRJbmRpdmlkdWFsUmVwb3J0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MovementReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92ZW1lbnRSZXBvcnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MovementReport/IndividualReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92ZW1lbnRSZXBvcnRcSW5kaXZpZHVhbFJlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/MovementReport/ReportForAll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92ZW1lbnRSZXBvcnRcUmVwb3J0Rm9yQWxsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Notifications/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTm90aWZpY2F0aW9uc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ObAdjustment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2JBZGp1c3RtZW50XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_AddShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9BZGRTaGlmdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_DayExchangeModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9EYXlFeGNoYW5nZU1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_DeleteModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9EZWxldGVNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_EditShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9FZGl0U2hpZnRNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_EmployeeBulkShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9FbXBsb3llZUJ1bGtTaGlmdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_ShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9TaGlmdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OffDayRoster/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmRGF5Um9zdGVyXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_AddShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9BZGRTaGlmdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_DeleteModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9EZWxldGVNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_EditShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9FZGl0U2hpZnRNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_EmployeeBulkShift.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9FbXBsb3llZUJ1bGtTaGlmdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_ShiftModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9TaGlmdE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OfficeDayRoster/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2ZmaWNlRGF5Um9zdGVyXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OpeningBalance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3BlbmluZ0JhbGFuY2VcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OrganizationBenefitsType/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uQmVuZWZpdHNUeXBlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OrganizationBenefitsType/_Save.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uQmVuZWZpdHNUeXBlXF9TYXZlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OrganizationBenefitsType/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uQmVuZWZpdHNUeXBlXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Organizations/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Organizations/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uc1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Organizations/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uc1xfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OrganizationTypes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uVHlwZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OrganizationTypes/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uVHlwZXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OrganizationTypes/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JnYW5pemF0aW9uVHlwZXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/OTPsetting/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT1RQc2V0dGluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PassingYear/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFzc2luZ1llYXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PassingYear/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFzc2luZ1llYXJcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PassingYear/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFzc2luZ1llYXJcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaymentModes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudE1vZGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaymentModes/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudE1vZGVzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaymentModes/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudE1vZGVzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaymentPeriods/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudFBlcmlvZHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaymentPeriods/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudFBlcmlvZHNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaymentPeriods/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudFBlcmlvZHNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEarlyPayment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVhcmx5UGF5bWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEarlyPayment/_Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVhcmx5UGF5bWVudFxfRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEarlyPayment/_Save.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVhcmx5UGF5bWVudFxfU2F2ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEarlyPayment/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVhcmx5UGF5bWVudFxfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEmpBenefitsUpdate/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVtcEJlbmVmaXRzVXBkYXRlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEmployeesAllowance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVtcGxveWVlc0FsbG93YW5jZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollEmpSalary/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbEVtcFNhbGFyeVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanEntry/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5FbnRyeVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanEntry/_Save.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5FbnRyeVxfU2F2ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanEntry/_TableLilstLaon.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5FbnRyeVxfVGFibGVMaWxzdExhb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanEntry/_Update.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5FbnRyeVxfVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanView/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5WaWV3XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanView/_ApprovedOrDecline.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5WaWV3XF9BcHByb3ZlZE9yRGVjbGluZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanView/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5WaWV3XF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollLoanView/_TableBelow.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbExvYW5WaWV3XF9UYWJsZUJlbG93LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollTaxPercentageSettigns/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbFRheFBlcmNlbnRhZ2VTZXR0aWduc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollTaxPercentageSettigns/_PayRollTaxPercentageSave.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbFRheFBlcmNlbnRhZ2VTZXR0aWduc1xfUGF5Um9sbFRheFBlcmNlbnRhZ2VTYXZlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PayRollTaxPercentageSettigns/_PayRolltaxPercentageTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5Um9sbFRheFBlcmNlbnRhZ2VTZXR0aWduc1xfUGF5Um9sbHRheFBlcmNlbnRhZ2VUYWJsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PaySlipForEmp/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5U2xpcEZvckVtcFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PostingRules/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG9zdGluZ1J1bGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PostingRules/_PostingRuleDetailsModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG9zdGluZ1J1bGVzXF9Qb3N0aW5nUnVsZURldGFpbHNNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PriceQuotationDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpY2VRdW90YXRpb25EZXRhaWxzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PriceQuotationDetails/_QuotationSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpY2VRdW90YXRpb25EZXRhaWxzXF9RdW90YXRpb25TaWRlYmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PriceQuotationList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpY2VRdW90YXRpb25MaXN0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PriceQuotation/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpY2VRdW90YXRpb25cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Priorities/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpb3JpdGllc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Priorities/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpb3JpdGllc1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Priorities/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJpb3JpdGllc1xfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProbationPeriodSetting/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvYmF0aW9uUGVyaW9kU2V0dGluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProbationPeriodSetting/_ProbationPeriodTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvYmF0aW9uUGVyaW9kU2V0dGluZ1xfUHJvYmF0aW9uUGVyaW9kVGFibGVMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProjectBoardView/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdEJvYXJkVmlld1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProjectCardView/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdENhcmRWaWV3XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProjectListView/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdExpc3RWaWV3XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PromotionApprove/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvbW90aW9uQXBwcm92ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PromotionList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvbW90aW9uTGlzdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Promotion/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvbW90aW9uXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Promotion/_PromotionForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvbW90aW9uXF9Qcm9tb3Rpb25Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProvisionPeriodTime/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvdmlzaW9uUGVyaW9kVGltZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProvisionPeriodTime/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvdmlzaW9uUGVyaW9kVGltZVxfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ProvisionPeriodTime/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvdmlzaW9uUGVyaW9kVGltZVxfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PurchaseOrderDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVyY2hhc2VPcmRlckRldGFpbHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PurchaseOrderDetails/_PurchaseOrderSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVyY2hhc2VPcmRlckRldGFpbHNcX1B1cmNoYXNlT3JkZXJTaWRlYmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PurchaseOrderList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVyY2hhc2VPcmRlckxpc3RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PurchaseOrder/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVyY2hhc2VPcmRlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/PurchaseReceive/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVyY2hhc2VSZWNlaXZlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Religions/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVsaWdpb25zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Religions/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVsaWdpb25zXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Religions/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVsaWdpb25zXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/RequisitionApprover/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVxdWlzaXRpb25BcHByb3ZlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/RequisitionToPurchaseOrder/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVxdWlzaXRpb25Ub1B1cmNoYXNlT3JkZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Requisition/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVxdWlzaXRpb25cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ResultType/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdWx0VHlwZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ResultType/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdWx0VHlwZVxfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ResultType/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdWx0VHlwZVxfVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/RoleCreateAssign/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZUNyZWF0ZUFzc2lnblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/RolePermission/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVBlcm1pc3Npb25cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/RolePermission/_PermissionTablePartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVBlcm1pc3Npb25cX1Blcm1pc3Npb25UYWJsZVBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SalesOrderDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNPcmRlckRldGFpbHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SalesOrderDetails/_SalesOrderSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNPcmRlckRldGFpbHNcX1NhbGVzT3JkZXJTaWRlYmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SalesOrderList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNPcmRlckxpc3RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SalesOrder/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNPcmRlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SecondTab/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vjb25kVGFiXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SecondTab/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vjb25kVGFiXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SecondTab/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vjb25kVGFiXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Services/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Services/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZXNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Services/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZXNcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ServiceYear/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZVllYXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ServiceYear/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZVllYXJcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/ServiceYear/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZVllYXJcX1RhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AdminsettingsNavs/CompanySettingsNavs/_MainSettingsTabPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEFkbWluc2V0dGluZ3NOYXZzXENvbXBhbnlTZXR0aW5nc05hdnNcX01haW5TZXR0aW5nc1RhYlBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AdminsettingsNavs/CompanySettingsNavs/_NavCompanySettingsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEFkbWluc2V0dGluZ3NOYXZzXENvbXBhbnlTZXR0aW5nc05hdnNcX05hdkNvbXBhbnlTZXR0aW5nc1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AdminsettingsNavs/CompanySettingsNavs/_NavGeneralSettingsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEFkbWluc2V0dGluZ3NOYXZzXENvbXBhbnlTZXR0aW5nc05hdnNcX05hdkdlbmVyYWxTZXR0aW5nc1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AdminsettingsNavs/_NavSystemSettingsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEFkbWluc2V0dGluZ3NOYXZzXF9OYXZTeXN0ZW1TZXR0aW5nc1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AttendenceReportNavs/_attendenceReportMenuTabs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEF0dGVuZGVuY2VSZXBvcnROYXZzXF9hdHRlbmRlbmNlUmVwb3J0TWVudVRhYnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AttendenceReportNavs/_AttendenceSubMenuReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEF0dGVuZGVuY2VSZXBvcnROYXZzXF9BdHRlbmRlbmNlU3ViTWVudVJlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AttendenceReportNavs/_AttendenceSubMenuReportMonthly.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEF0dGVuZGVuY2VSZXBvcnROYXZzXF9BdHRlbmRlbmNlU3ViTWVudVJlcG9ydE1vbnRobHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/AttendenceReportNavs/_AttendenceSubMenuReportMovement.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEF0dGVuZGVuY2VSZXBvcnROYXZzXF9BdHRlbmRlbmNlU3ViTWVudVJlcG9ydE1vdmVtZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/Components/MenuViewComponents/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcTWVudVZpZXdDb21wb25lbnRzXERlZmF1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/Employee/_EmployeeDropDownPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVtcGxveWVlXF9FbXBsb3llZURyb3BEb3duUGFydGlhbFZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/Employee/_EmployeeNavigation - Copy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVtcGxveWVlXF9FbXBsb3llZU5hdmlnYXRpb24gLSBDb3B5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/Employee/_EmployeeNavigation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVtcGxveWVlXF9FbXBsb3llZU5hdmlnYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/HRMsettingsNavs/HRMsettingNavPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEhSTXNldHRpbmdzTmF2c1xIUk1zZXR0aW5nTmF2UGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/RolesAlert/_ConfirmNewRoleModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFJvbGVzQWxlcnRcX0NvbmZpcm1OZXdSb2xlTW9kYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/RolesAlert/_ConfirmPermissionChangeModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFJvbGVzQWxlcnRcX0NvbmZpcm1QZXJtaXNzaW9uQ2hhbmdlTW9kYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/RolesAlert/_confirmRemoveUserModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFJvbGVzQWxlcnRcX2NvbmZpcm1SZW1vdmVVc2VyTW9kYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/RolesAlert/_createUserModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFJvbGVzQWxlcnRcX2NyZWF0ZVVzZXJNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/RolesAlert/_missingEmailModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFJvbGVzQWxlcnRcX21pc3NpbmdFbWFpbE1vZGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/RolesAlert/_SavePermissionModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFJvbGVzQWxlcnRcX1NhdmVQZXJtaXNzaW9uTW9kYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_Alerts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BbGVydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_ConfirmActiveStatusMessg.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Db25maXJtQWN0aXZlU3RhdHVzTWVzc2cuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_ConfirmDelete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Db25maXJtRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_ConfirmInActiveStatusMessg.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Db25maXJtSW5BY3RpdmVTdGF0dXNNZXNzZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_ConfirmResetPass.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Db25maXJtUmVzZXRQYXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_Header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9IZWFkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_loadingIndicator.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9sb2FkaW5nSW5kaWNhdG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_SearchBoxModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TZWFyY2hCb3hNb2RhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_AtributeProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfQXRyaWJ1dGVQcm9kdWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_BuyCollectionGetGift.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfQnV5Q29sbGVjdGlvbkdldEdpZnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_BuyGetDiscount.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfQnV5R2V0RGlzY291bnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_BuyGetFree.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfQnV5R2V0RnJlZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_ComboProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfQ29tYm9Qcm9kdWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_Service.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfU2VydmljZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SingleProduct/_SingleProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luZ2xlUHJvZHVjdFxfU2luZ2xlUHJvZHVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SMSsetting/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU01Tc2V0dGluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SMSsetting/_SmsSettingsTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU01Tc2V0dGluZ1xfU21zU2V0dGluZ3NUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Status/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhdHVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Status/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhdHVzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Status/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhdHVzXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/SystemSetting/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3lzdGVtU2V0dGluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/TeamDetails/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhbURldGFpbHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Test/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVzdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/TrainingYear/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdZZWFyXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/TrainingYear/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdZZWFyXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/TrainingYear/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdZZWFyXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/TransactionAccount/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25BY2NvdW50XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/UserList/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlckxpc3RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/UserProfile/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclByb2ZpbGVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/UserProfile/_ChangePasswordPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclByb2ZpbGVcX0NoYW5nZVBhc3N3b3JkUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/VisitingPath/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlzaXRpbmdQYXRoXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/WeekendSettings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcV2Vla2VuZFNldHRpbmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/WeekendSettings/_WeekendSettingsEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcV2Vla2VuZFNldHRpbmdzXF9XZWVrZW5kU2V0dGluZ3NFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/WeekendSettings/_WeekendSettingsTableList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcV2Vla2VuZFNldHRpbmdzXF9XZWVrZW5kU2V0dGluZ3NUYWJsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/YearlyEndBonusType/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWVhcmx5RW5kQm9udXNUeXBlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/YearlyEndBonusType/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWVhcmx5RW5kQm9udXNUeXBlXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/YearlyEndBonusType/_Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWVhcmx5RW5kQm9udXNUeXBlXF9UYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/YearlyReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWVhcmx5UmVwb3J0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutAccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0QWNjZXNzRGVuaWVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-doc469ro0c
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutEmailOtpPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0RW1haWxPdHBQYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-fm4tok48ee
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutLockScreenPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0TG9ja1NjcmVlblBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-txs455lv7v
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0TG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-zff3bb6ze0
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutRegister.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0UmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-ej8uekf7un
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0UmVzZXRQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-26hfr79di8
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/LoginLayouts/_LayoutTwoFA.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExvZ2luTGF5b3V0c1xfTGF5b3V0VHdvRkEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-1dsi74harw
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-qs0s05yroy
+
+[D:/GCTL_Infosys/Gctl _ERP New/gctl_erp/GCTL_App/Views/Shared/_LayoutForceChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRGb3JjZUNoYW5nZVBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-ljc3pt7y6q

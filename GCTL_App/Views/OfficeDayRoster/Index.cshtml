@@ -1,0 +1,123 @@
+﻿@section Styles {
+    <style>
+        #hiddenDiv {
+            display: none; /* Initially hidden */
+        }
+
+        #div2 {
+            display: none;
+        }
+
+        .disabled {
+            pointer-events: none;
+            opacity: 0.5;
+        }
+
+        .add-shift-btn, .edit-shift-btn {
+            display: none;
+            align-items: center;
+        }
+
+        .shift-cell:hover .add-shift-btn {
+            display: inline-block;
+        }
+
+        .startTime:hover .edit-shift-btn {
+            display: inline-block;
+            background-color: white;
+            color: black;
+            /* margin-bottom: 5px; */
+        }
+
+        .shift-block {
+            background: repeating-linear-gradient( 135deg, #e5e5e5, #e5e5e5 10px, #f7f7f7 10px, #f7f7f7 20px );
+            border-radius: .4rem;
+            padding: 5px 0 5px 0;
+        }
+
+        .holiday-block {
+            background: repeating-linear-gradient( 135deg, #e5e5e5, #e5e5e5 10px, #f7f7f7 10px, #f7f7f7 20px );
+            border-radius: .4rem;
+            padding: 5px 0 5px 0;
+        }
+
+        /* Freeze first column */
+        .sticky-col {
+            position: sticky;
+            left: 0;
+            background: white;
+            z-index: 2; /* Keeps it above scrollable content */
+            /* min-width: 200px;
+                    max-width: 250px; */
+        }
+
+        /* Ensure thead has higher stacking context */
+        table thead th.sticky-col {
+            z-index: 3;
+        }
+
+        /* Make the dropdown list scrollable */
+        .choices__list--dropdown .choices__list[role="listbox"] {
+            max-height: 300px; /* adjust */
+            overflow-y: auto;
+        }
+
+
+    </style>
+}
+
+<div class="mb-9 mt-4">
+    <div class="card">
+        <div class="card-body">
+            <ul class="nav nav-underline fs-9" id="myTab">
+                <li class="nav-item">
+                    <a class="nav-link active" href="/OfficeDayRoster/Index">@Html.SmartLocalize("Assign roster in office day")</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/OffDayRoster/Index">@Html.SmartLocalize("Assign roster in Offday")</a>
+                </li>
+            </ul>
+
+            <div class="tab-content mt-3" id="myTabContent">
+                <div class="tab-pane fade show active">
+                    <div class="border-translucent py-3">
+                        <partial name="_Form" model="Model.Setup" />
+                    </div>
+                </div>
+            </div>
+            <partial name="_Table" />
+        </div>
+    </div>
+</div>
+
+<partial name="_AddShiftModal" model="Model.ModalAdd" />
+@* <partial name="_DayExchangeModal" /> *@
+<partial name="_DeleteModal" />
+<partial name="_EditShiftModal" model="Model.Edit" />
+@* <partial name="_EmployeeBulkShift" /> *@
+@* <partial name="_ShiftModal" /> *@
+@* <script>
+    flatpickr("#datepickerf", {
+      mode: "multiple", // allow multiple selections
+      dateFormat: "Y-m-d",
+      enable: [
+        function(date) {
+          // Enable only Fridays (Friday = 5)
+          return date.getDay() === 5;
+        }
+      ]
+    });
+</script> *@
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+    <script src="~/js/pages/attendancemanagement/schedulemanagement/officedayroster.js"></script>
+    <script>
+        $(function () {
+            var options = {
+                baseUrl: '@Url.Action("", "OfficeDayRoster")'
+            };
+            options.load = () => { };
+            $.officedayroster(options);
+        });
+    </script>
+}

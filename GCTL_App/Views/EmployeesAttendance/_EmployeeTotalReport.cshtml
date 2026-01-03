@@ -1,0 +1,229 @@
+﻿@{
+	var fullName = ViewData["FullName"] as string;
+	var profilePicturePath = ViewData["ProfilePicturePath"] as string;
+	var current = (string)ViewData["CurrentTime"];
+	var isoNow = (string)ViewData["NowIso"];
+	var tzId = (string)ViewData["TzId"]; // IANA works best (e.g., "Asia/Dhaka")
+	var initials = !string.IsNullOrEmpty(fullName) ? fullName.Trim()[0].ToString().ToUpper() : "?";
+	bool hasImage = !string.IsNullOrWhiteSpace(profilePicturePath)
+							&& !profilePicturePath.ToLower().Contains("null");
+	var hasCheckIn = ViewData["CheckInTime"] != null;
+	//var currentLocale = ViewData["Locale"]; // Assuming _loc is the current locale context object
+	//var timeZone = ViewData["TimeZone"]; // Assuming you have access to the time zone
+}
+
+
+
+<div class="col-xl-3 col-lg-4 d-flex">
+	<div class="card flex-fill">
+		<div class="card-body">
+			<div class="mb-3 text-center">
+				<h6 class="fw-medium text-gray-5 mb-2">Hello, @fullName</h6>
+				<h4 id="current-time"></h4>
+				<h4 ></h4>
+			</div>
+			
+			<div class="attendance-circle-progress mx-auto mb-3" data-value='65'>
+				<div class="avatar avatar-4xl start-50 translate-middle-x d-flex align-items-center justify-content-center rounded-circle bg-secondary text-white fw-bold"
+                      style="width: 80px; height: 80px; font-size: 32px; overflow: hidden;">
+					@if (ViewData["IsCustomPicture"] != null && (bool)ViewData["IsCustomPicture"])
+					{
+						<img src="@Url.Content(ViewData["ProfilePicturePath"]?.ToString())"
+							 alt="Profile Picture"
+							 class="rounded-circle"
+							 style="width: 100%; height: 100%; object-fit: cover;" />
+					}
+					else
+					{
+            
+							var fullName2 = (string)ViewData["FullName"] ?? "U";
+							var firstLetter = fullName2.Trim().Substring(0, 1).ToUpper();
+            
+						@firstLetter
+					}
+                </div>
+			</div>
+			@* <div class="text-center">
+				@if (!hasCheckIn)
+				{
+					<div class="badge text-bg-danger mb-3 px-5 py-2">Absent</div>
+				}
+				else
+				{
+					<div class="badge text-bg-success mb-3 px-5 py-2">
+						Production: <span id="productionTime"></span>
+					</div>
+				}
+				<h6 class="fw-medium d-flex align-items-center justify-content-center mb-3">
+					<i class="ti ti-fingerprint text-primary me-1"></i>
+					@if (ViewData["CheckInTime"] != null)
+                    {
+						<text> Punch In at @ViewData["CheckInTime"]</text>
+                    }
+				</h6>
+				
+			</div> *@
+			<div class="text-center">
+				<div id="statusBadge">
+					
+				</div>
+
+				<h6 class="fw-medium d-flex align-items-center justify-content-center mb-3">
+					<i class="ti ti-fingerprint text-primary me-1"></i>
+					<span id="checkInText">
+						
+					</span>
+				</h6>
+			</div>
+
+		</div>
+	</div>
+</div>
+<div class="col-xl-9 col-lg-8 d-flex">
+	<div class="row flex-fill">
+
+		<div class="col-xl-3 col-md-6 mb-3">
+			<div class="card">
+				<div class="card-body">
+					<div id="totalHoursBox">
+						
+					</div>
+					@* <div class="mb-2 pb-2">
+						<span class="avatar avatar-sm mb-2"><i class="ti ti-clock-stop"></i></span>
+						<h3 class="mb-2">@ViewData["ProductionTime"] / <span class="fs-20 text-gray-5"> @ViewData["TotalWorkingHours"]</span></h3>
+						<p class="fw-medium text-truncate">Total Hours Today</p>
+					</div> *@
+					@* <div>
+						<p class="d-flex align-items-center fs-13">
+							<i class="fa fa-arrow-up fs-12 me-2"></i>
+							<span>5% This Week</span>
+						</p>
+					</div> *@
+				</div>
+			</div>
+		</div>
+
+		<div class="col-xl-3 col-md-6 mb-3">
+			<div class="card">
+				<div class="card-body">
+					<div class=" mb-2 pb-2">
+						<span class="avatar avatar-sm  mb-2"><i class="ti ti-clock-up"></i></span>
+						<h3 class="mb-2">@ViewData["TotalWorkedHoursWeek"] / <span class="fs-20 text-gray-5"> @ViewData["TotalWorkingHoursWeek"] </span></h3>
+						<p class="fw-medium text-truncate">Total Hours This Week</p>
+					</div>
+					@* <div>
+						<p class="d-flex align-items-center fs-13">
+							<i class="fa fa-arrow-up fs-12 me-2"></i>
+							<span>7% Last Week</span>
+						</p>
+					</div> *@
+				</div>
+			</div>
+		</div>
+		<div class="col-xl-3 col-md-6 mb-3">
+			<div class="card">
+				<div class="card-body">
+					<div class="mb-2 pb-2">
+						<span class="avatar avatar-sm  mb-2"><i class="ti ti-calendar-up"></i></span>
+						<h3 class="mb-2">@ViewData["TotalWorkedHoursMonth"] / <span class="fs-20 text-gray-5"> @ViewData["TotalWorkingHoursMonth"]</span></h3>
+						<p class="fw-medium text-truncate">Total Hours This Month</p>
+					</div>
+					@* <div>
+						<p class="d-flex align-items-center fs-13 text-truncate">
+							<i class="fa fa-arrow-down fs-12 me-2"></i>
+							<span>8% Last Month</span>
+						</p>
+					</div> *@
+				</div>
+			</div>
+		</div>
+
+		<div class="col-xl-3 col-md-6 mb-3">
+			<div class="card">
+				<div class="card-body">
+					<div class="mb-2 pb-2">
+						<span class="avatar avatar-sm bg-pink mb-2"><i class="ti ti-calendar-star"></i></span>
+						<h3 class="mb-2">00 / <span class="fs-20 text-gray-5"> 00</span></h3>
+						<p class="fw-medium text-truncate">Overtime this Month</p>
+					</div>
+					@* <div>
+						<p class="d-flex align-items-center fs-13 text-truncate">
+							<i class="fa fa-arrow-down fs-12 me-2"></i>
+							<span>6% Last Month</span>
+						</p>
+					</div> *@
+				</div>
+			</div>
+		</div>
+		<!-- Time Summary -->
+		<div class="col-md-12">
+			<div class="card">
+				<div class="card-body">
+					<div class="row">
+						<div class="col-xl-2">
+							<div class="mb-2">
+								<p class="mb-1"><i class="ti ti-point-filled text-dark-transparent me-1"></i>Total Office hours</p>
+								<h3 id="totalWorkingHours">--</h3>
+							</div>
+						</div>
+						<div class="col-xl-2">
+							<div class="mb-2">
+								<p class="mb-1"><i class="ti ti-point-filled text-success me-1"></i>Productive Hours</p>
+								<h3 id="productiveHours">--</h3>
+							</div>
+						</div>
+						<div class="col-xl-2">
+							<div class="mb-2">
+								<p class="mb-1"><i class="ti ti-point-filled text-warning me-1"></i>Break hours</p>
+								<h3 id="breakHours">--</h3>
+							</div>
+						</div>
+						<div class="col-xl-2">
+							<div class="mb-2">
+								<p class="mb-1"><i class="ti ti-point-filled text-info me-1"></i>Overtime</p>
+								<h3 id="overtime">--</h3>
+							</div>		   
+						</div>			   
+						<div class="col-xl-2">
+							<div class="mb-2">
+								<p class="mb-1"><i class="ti ti-point-filled text-info me-1"></i>Late Entry</p>
+								<h3 id="lateHours">--</h3>
+							</div>		   
+						</div>			   
+						<div class="col-xl-2">
+							<div class="mb-2">
+								<p class="mb-1"><i class="ti ti-point-filled text-info me-1"></i>Early Leave</p>
+								<h3 id="earlyHours">--</h3>
+							</div>
+						</div>
+					</div>
+
+					<!-- Progress Bars -->
+					<div class="row">
+						<div class="col-md-12">
+							<div class="progress bg-transparent-dark mb-3 position-relative" style="height: 24px;" id="progressBars">
+								
+							</div>
+						</div>
+
+						<!-- Timeline Labels -->
+						<div class="col-md-12">
+							<div class="d-flex align-items-center justify-content-between flex-wrap row-gap-2" id="timelineLabels">
+								<!-- JS will dynamically insert <span class="fs-10">HH:MM</span> here -->
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		
+		@* <div class="progress-bar bg-white rounded" id="progressTotal" role="progressbar" style="width: 100%; position: absolute;"></div>
+								<div class="progress-bar bg-success rounded" id="progressProductive"></div>
+								<div class="progress-bar bg-warning rounded" id="progressBreak"></div>
+								<div class="progress-bar bg-info rounded" id="progressOvertime"></div> *@
+
+
+	</div>
+</div>

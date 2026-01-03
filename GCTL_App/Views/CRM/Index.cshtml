@@ -1,0 +1,239 @@
+﻿@using GCTL.Core.ViewModels.CRM
+@model CustomerInfoVM
+<style>
+    #result-show-div .item.active {
+        background-color: #007bff;
+        color: white;
+    }
+
+    .choices {
+        margin-bottom: 0 !important; /* remove margin */
+    }
+    /* Hide scrollbar but keep scrolling */
+    .choices__list--dropdown .choices__list {
+        max-height: 200px; /* control height */
+        overflow-y: auto;
+        scrollbar-width: none; /* Firefox */
+    }
+
+        .choices__list--dropdown .choices__list::-webkit-scrollbar {
+            display: none; /* Chrome, Safari, Edge */
+        }
+</style> 
+<div class="container m-0 p-0">
+
+    <div class="mb-4">
+        <div class="card">
+            <div class="card-header d-flex align-items-center justify-content-between flex-wrap row-gap-3 mb-1">
+                <h4 class="mb-1">@Html.SmartLocalize("Leads")</h4>
+                <div class="d-flex my-xl-auto right-content align-items-center flex-wrap row-gap-3">
+                    <div class="dropdown me-3">
+                        <div class="input-icon-end position-relative">
+                            <input class="form-control" id="dataSearch" type="text" placeholder="@Html.SmartLocalize("Search...")">
+                        </div>
+                    </div>
+
+                    <div class="dropdown me-3">
+                        <div class="columnDrag leadTable" placeholder="Column settings"></div>
+                    </div>
+
+
+                    <div class="dropdown me-3">
+                        <div class="input-icon-end position-relative">
+                            <input class="form-control datetimepicker flatpickr-input caiCon" id="dateRange2" type="text" placeholder="@Html.SmartLocalize("Select Date Range")" data-options='{"mode":"range","dateFormat":"d/m/y","disableMobile":true}' readonly="readonly">
+                        </div>
+                    </div>
+                    <div class="me-3">
+                        <select class="form-select choiceDD mb-0" id="customerType" name="customerType" required>
+                        <option value="">@Html.SmartLocalize("Customer Type")</option>
+                        @foreach (var item in ViewBag.ServiceTypeDD)
+                        {
+                            <option value="@item.Value">@item.Text.ToUpper()</option>
+                        }
+                    </select>
+                    </div>
+
+                    <div class="me-3" style="min-width: 175px;">
+                        <select class="form-select choiceDD mb-0" id="LeadStatus" required>
+                        <option value="">@Html.SmartLocalize("Status")</option>
+                        @foreach (var item in ViewBag.LeadStatus2)
+                        {
+                            <option value="@item.Text">@item.Text.ToUpper()</option>
+                        }
+                    </select>
+                    </div>
+
+                    <div class="dropdown me-3">
+                        <div class="input-group">
+                            <div class="input-group-prepend">
+                                <span class="input-group-text">@Html.SmartLocalize("Showing")</span>
+                            </div>
+                            <select class="form-select" id="pageElementSize" data-choices="data-choices" size="1" name="pageSizeSelectApprove" data-options='{"removeItemButton":true,"placeholder":true}'>
+                                <option value="10">10</option>
+                                <option value="25">25</option>
+                                <option value="50">50</option>
+                                <option value="100">100</option>
+                            </select>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <div class="border-translucent p-3">
+                <div id="processedResignationTable">
+                    <div class="table-responsive scrollbar mx-n1 px-1">
+                        <table class="table table-sm fs-9 leads-table dyn-tableDrag leadTable table-hover" id="resignProcessed">
+                            <thead>
+                                <tr>
+                                    @* <th class="white-space-nowrap fs-9 align-middle ps-0" style="max-width:20px; width:18px;">
+                                        <div class="form-check mb-0 fs-8">
+                                            <input class="form-check-input" type="checkbox" data-bulk-select='{"body":"processed-resignation-body"}' />
+                                        </div>
+                                    </th> *@
+                                    <th class="sort align-middle text-uppercase text-nowrap" scope="col" data-sort="leadName" data-column="0" style="max-width:25px; width:25px;">@Html.SmartLocalize("SL")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="leadName" data-column="1">@Html.SmartLocalize("Leads Name")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="leadStatus" data-column="2">@Html.SmartLocalize("Lead Status")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="leadSourceName" data-column="3">@Html.SmartLocalize("Lead Source")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="leadOwnerName" data-column="4">@Html.SmartLocalize("Lead Owner")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="approximateDealValue" data-column="5">@Html.SmartLocalize("Deal Value")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="probabilityPercentage" data-column="6">@Html.SmartLocalize("Probability (%)")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="email" data-column="7">@Html.SmartLocalize("Email")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="phone" data-column="8">@Html.SmartLocalize("Phone")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="contactName" data-column="9">@Html.SmartLocalize("Contact")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="status" data-column="10">@Html.SmartLocalize("Status")</th>
+                                    <th class="sort align-middle ps-4 pe-5 text-uppercase text-nowrap" scope="col" data-sort="status" data-column="11">@Html.SmartLocalize("Action")</th>
+                                </tr>
+                            </thead>
+                            <tbody class="list" id="processed-resignation-body">
+                                <!-- Processed resignation rows will be populated here -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="row align-items-center justify-content-between pe-0 fs-9">
+                        <div class="col-auto d-flex">
+                            <p class="mb-0 d-none d-sm-block me-3 fw-semibold text-body" id="totalApprove" data-list-info="data-list-info"></p>
+                        </div>
+                        <div class="col-auto d-flex">
+                            @* <button class="page-link" data-list-pagination="prev"><span class="fas fa-chevron-left"></span></button> *@
+                            <ul class="mb-0 pagination" id="pageNumber"></ul>
+                            @* <button class="page-link pe-0" data-list-pagination="next"><span class="fas fa-chevron-right"></span></button> *@
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* 
+<!--- edit modal -----><!-- Button trigger modal -->
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Edit Lead</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row gy-3 ">
+                    <input type="hidden" id="leadID"/>
+                    <div class="col-md-6">
+                        <label for="form-control">Lead Name</label>
+                        <input class="form-control" id="leadName" type="text" />
+                    </div>
+                    <div class="col-md-6">
+                        <label for="form-control">Status Name</label>
+                        <select class="form-select" id="leadStatusID"  asp-items="@ViewBag.LeadStatus as SelectList">
+                            <option value="" disabled selected>Select Staus</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-contro" for="organizerMultiple">@Html.SmartLocalize("Lead Owner Name")</label>
+                        <select class="form-select" id="leadOwnerId" aria-label="Default select example">
+                            <option value="" selected disabled>select Owner Name</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="form-control">Lead Source</label>
+                        <select class="form-select" id="leadSourceID"  asp-items="@ViewBag.LeadSourceDD as SelectList" required>
+                            <option value="" disabled>select</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="form-control">Priority</label>
+                        <select class="form-select" id="leadPriorityID" asp-items="@ViewBag.LeadPriorities as SelectList">
+                            <option value="" disabled>select Priority</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="form-control">Approximate Deal Value</label>
+                        <input class="form-control" id="approximateDealValue"  type="text" placeholder="" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="form-control">Service Type</label>
+                        <select class="form-multi-select form-multi-select" multiple id="serviceTypes" asp-items="@ViewBag.ServiceDD as SelectList">
+                            <option value="" disabled selected>@Html.SmartLocalize("Select Service")...</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="form-control">@Html.SmartLocalize("Probability (%)")</label>
+                        <div class="d-flex align-items-center mt-1">
+                            <input type="range" class="form-range" min="0" max="100" step="1" id="probabilityPercentage" value="" oninput="completionValue.innerText = this.value + '%'">
+                            <span id="completionValue" class="text-primary fw-bold ps-2 fs-8" style="width: 55px;">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12">
+                        <div class="form-floating">
+                            <textarea class="form-control h-100" id="descriptionText" rows="3" placeholder=""></textarea>
+
+                            <label for="form-control">@Html.SmartLocalize("Description")</label>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="submit" id="editBtn" class="btn btn-primary">Save</button>
+            </div>
+        </div>
+    </div>
+</div> *@
+
+
+<!-- FIRST MODAL -->
+<div class="modal fade" id="createLeadModalToggle" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><span id="leadModalTitle"></span> Lead</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="create-lead-modal-body"></div>
+        </div>
+    </div>
+</div>
+
+<!-- SECOND MODAL -->
+<div class="modal fade" id="openCustomerModalToggle" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><span id="customerModalActionName"></span> Customer</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="customer-modal-content"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/CRM/crm_index.js"></script>
+}

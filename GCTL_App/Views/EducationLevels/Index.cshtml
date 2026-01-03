@@ -1,0 +1,36 @@
+﻿@model GCTL_App.ViewModels.MasterSetup.EducationLevels.EducationLevelPageVM
+
+@{
+    ViewData["Title"] = @Html.SmartLocalize("Add Education Level");
+}
+
+<div class="row g-2">
+    <div class="col-12 col-md-7 col-xl-5 col-xxl-5">
+        <partial name="_Form" model="Model.Setup" />
+    </div>
+
+    <div class="col-12 col-md-7 col-xl-7 col-xxl-7">
+        <partial name="_Table" />
+    </div>
+</div>
+
+<partial name="_ConfirmDelete" />
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script src="~/js/pages/mastersetup/educationLevel.js"></script>
+    <script type="text/javascript">
+        $(function () {
+            var options = {
+                baseUrl: '@Url.Action("", "EducationLevels")'
+            };
+            options.load = () => {
+
+            };
+
+            $.educationLevel(options);
+        });
+    </script>
+}

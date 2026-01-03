@@ -1,0 +1,44 @@
+﻿@model GCTL.Core.ViewModels.MasterSetup.LeadStatuses.LeadStatusVM
+
+<div class="card h-100">
+    <div class="card-header border-bottom-1">
+        <div class="row justify-content-between align-items-center">
+            <div class="col-auto">
+                <h3 class="text-body-emphasis mt-3">@Html.SmartLocalize("Add Lead Sataus")</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body mt-2">
+        <form asp-action="Create" asp-controller="LeadStatuses" method="post" enctype="multipart/form-data" id="leadStatus-form">
+            @Html.AntiForgeryToken()
+            <div class="col-sm-12 col-md-12 mb-2">
+                <input type="hidden" asp-for="LeadStatusID" />
+
+                <div class="flatpickr-input-container">
+                    <div class="form-floating">
+                        <input class="form-control" asp-for="LeadStatusName" type="text" placeholder="@Html.SmartLocalize("Lead Status Name")" />
+                        <label asp-for="LeadStatusName">@Html.SmartLocalize("Lead Status Name") <span style="color: red;">*</span></label>
+                    </div>
+                    <span id="nameError" class="text-danger" style="display:none;"></span>
+                </div>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="IsSpecial" name="IsSpecial">
+                <label class="form-check-label" for="IsSpecial">
+                    Is Special
+                </label>
+            </div>
+            <div class="col-12 mb-2">
+                <div class="row g-3 justify-content-end">
+                    <div class="col-auto">
+                        <button type="reset" class="btn btn-phoenix-primary px-5" id="leadStatus-resetBtn">@Html.SmartLocalize("Reset")</button>
+                    </div>
+                    <div class="col-auto">
+                        <button type="submit" class="btn btn-primary px-5 px-sm-15" id="leadStatus-saveBtn">@Html.SmartLocalize("Save")</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

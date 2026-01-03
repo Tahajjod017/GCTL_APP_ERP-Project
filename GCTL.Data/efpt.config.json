@@ -1,0 +1,1065 @@
+﻿{
+   "CodeGenerationMode": 4,
+   "ContextClassName": "AppDbContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1244",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Models",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "GCTL.Data",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[Bank].[BankAccountInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[BankBranches]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[Banks]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[ChequeDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[PaymentChequeActivity]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[PaymentChequeInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[PaymentMethods]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Bank].[PaymentTransactions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[BaseAccounts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[Classes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[CreditNote]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[CreditNoteItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[DebitNote]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[DebitNoteItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[FinancialYears]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[HeadDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[Heads]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[JournalDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[JournalHeads]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[JournalHeadTbls]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[Journals]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[JournalTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[MainAccounts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[OpeningBalances]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[PostingRuleDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[PostingRules]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[SubAccounts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[COA].[TransactionAccounts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[Addresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[AddressTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[CompanyBranchAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[CompanyBranches]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[CompanyWarehouseAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[CompanyWarehouses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[CustomerAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[CustomerGroup]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[Customers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[OrganizationTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Customer].[OtherContacts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ActionLogs]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ActionTaken]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AlertForEmployee]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Alerts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ApprovalDesignation]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ApprovalSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ApprovalTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetRoleClaims]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetRoles]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetUserClaims]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetUserLogins]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetUserRoles]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetUsers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AspNetUserTokens]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Attendance]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AttendanceLog]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[BloodGroup]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CompensationDayExchanges]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CompensationTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Country]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Currencies]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[DefaultShifts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Degree]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Departments]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Designations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EducationBoard]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EducationLevels]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Elements]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmailSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeActionTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeAdditionalInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeBaseAllowances]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeBaseBenefits]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeBasePaymentModes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeCareerChangeHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeCareerChanges]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeEducationalInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeEmeContacts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeFamilyInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeOfficeInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Employees]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeSalarySettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeTranningInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeTransfer]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeTransferHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmployeeType]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[EmploymentNature]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Genders]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Grade]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Holidays]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LanguageInd_bn]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LanguageInd_en]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LanguageInd_hi]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LanguageInd_zh]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LanguageLists]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LanguageMainTables]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LeaveApplications]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LeaveBalances]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LeaveBaseApprovalHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LeavePolicyConfiguration]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LeaveTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[LicenceTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[MaritalStatus]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[MenuTab]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[MessageContent]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Organization]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[OrganizationBranches]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[OTPSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Pages]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PassingYears]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PaymentModes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PaymentPeriodTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Permissions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ProbetionPeriodSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ProvisionPeriodTtimeTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Religions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ReportContent]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ResultTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[RoleElementPermissions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[RoleModulePermissions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[RosterInHolyDays]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[RosterInOfficeDays]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Services]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ServiceYears]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Shifts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SickLeaveDocument]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SMSSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralBioWeeklyPattern]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralBioWeeklyPatternDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralMonthlyPattern]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralMonthlyPatternDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralPatternAssignList]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralPatternTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralWeeklyPattern]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SpiralWeeklyPatternDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Statuses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[TenantInfo]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[TrainingYears]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[UserVisitLogs]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[WeekendDays]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[WeekendSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[YearlyEndBonusTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[Divisions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[EmployeeAdvanceFor]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[EmployeeAdvances]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[GroupEmployee]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[Jobs]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[JobTeamActivities]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[JobTeams]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[JobTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[FS].[JobWays]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[AttendancePolicies]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[DailyAttendanceStatus]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[Resignations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[ResignationsApprovalHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[TerminationApprovalHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[Terminations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[HRM].[TerminationTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadActivityTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadProjectTeamMembers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadProjectTeams]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[Leads]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadServices]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadSources]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadStatuses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[LeadTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Lead].[Priorities]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[Benefits]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[BenefitSetups]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[BenefitTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[CalculationTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[EmployeeAllowances]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[EmployeeAllowanceSetup]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[EmployeeAllowanceTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[EmployeeBenefits]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[Loan]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[LoanBaseApprovalHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[LoanDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[LoanInstallmentPeriods]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[PayAllowancBenifits]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[PayDeductions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[PaySlips]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[PSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Payroll].[SalaryTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[AttributeNames]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[AttributeValues]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[BarcodeGenerateFrom]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ChallanItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Challans]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[DeliveryMethods]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Inventory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[InventoryTransactionHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[InventoryTransferItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[InventoryTransfers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[InvoiceBaseCAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[InvoiceItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Invoices]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Locations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PriceQuotations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PriceQuotationVersionItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PriceQuotationVersions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductAdvancedPricing]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductAttributes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductBarcodes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductBrands]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductCategories]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductImages]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductPricing]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Products]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductSubCategories]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ProductTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurchaseReceiveItemHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurchaseReceiveItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurchaseReceives]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurchasOrderItemVersions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurchasOrders]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurchasOrderVersions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[PurOrderBaseSAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ReqApprovalSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ReqApprovalStepApprovers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ReqItemApprovalHistory]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[RequisitionItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Requisitions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[SAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[SAddressTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[SalesOrders]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[SalesOrdersVersions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[SalesOrderVersionItems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[SupplierAddresses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Suppliers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[UnitTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[WarrantyTypes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[Wirehouses]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[AppSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[DateFormats]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[Localizations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[MobileApps]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[Percentages]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[TimeFormats]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Settings].[Timezones]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[Shift].[EmployeeFinalShifts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[SC].[ServiceView]",
+         "ObjectType": 3
+      },
+      {
+         "Name": "[dbo].[aa]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[cc]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetModules]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetPaginatedEmployeeAttendance]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetUserByEmail]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[Prc_GetEmployeesPaged]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[SeedDateForSC]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_GetAllEmployeeShifts]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_GetUserPermissionsByRoleIds]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_InsertOrUpdateShifts]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_processFinalAtt]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_ProcessPunch]",
+         "ObjectType": 1
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": true,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": true,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": false,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false
+}

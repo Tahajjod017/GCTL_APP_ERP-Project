@@ -1,0 +1,270 @@
+﻿@model GCTL.Core.ViewModels.AttendanceManagement.ScheduleManagement.Shift.ShiftsSetupVM
+
+<div class="card">
+    <div class="card-header">
+        <h4 class="mb-1">@Html.SmartLocalize("Add New Shift")</h4>
+    </div>
+    <div class="card-body">
+        <form asp-action="Create" asp-controller="AddShift" method="post" enctype="multipart/form-data" id="addShift-Addform">
+            @Html.AntiForgeryToken()
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label class="form-label" asp-for="OrganizationIDs">@Html.SmartLocalize("Organization Name")<span style="color:red;">&nbsp;*</span></label>
+                        <select class="form-multi-select coreUiDD" asp-for="OrganizationIDs" asp-items="@ViewBag.OrganizationDD as SelectList"
+                                id="OrganizationIDs"
+                                multiple
+                                data-coreui-selection-type="counter"
+                                data-coreui-search="true"
+                                data-coreui-placeholder="@Html.SmartLocalize("Select Organization")..." required>
+                        </select>
+                        <span asp-validation-for="OrganizationIDs" id="OrganizationIDsError" class="text-danger" style="display:none;"></span>
+                    </div>
+
+                    @* <div class="mb-3">
+                            <label class="form-label" asp-for="OrganizationIDs">@Html.SmartLocalize("Organization Name")<span style="color:red;">&nbsp;*</span></label>
+                            <select class="form-multi-select coreUiDD"
+                                    id="OrganizationIDs"
+                                    multiple
+                                    data-coreui-selection-type="counter"
+                                    data-coreui-search="true"
+                                    data-coreui-placeholder="@Html.SmartLocalize("Select Organization")..." required >
+                            </select>
+                            <span asp-validation-for="OrganizationIDs" id="OrganizationIDsError" class="text-danger" style="display:none;"></span>
+                        </div> *@
+                </div>
+
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label class="form-label" asp-for="ShiftName">@Html.SmartLocalize("Shift Name")<span style="color:red;">&nbsp;*</span></label>
+                        <input class="form-control" asp-for="ShiftName" type="text" placeholder="@Html.SmartLocalize("Enter Name")" required />
+                        <span asp-validation-for="ShiftName" id="ShiftNameError" class="text-danger" style="display:none;"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label class="form-label" asp-for="StartTime">@Html.SmartLocalize("Start Time")<span style="color:red;">&nbsp;*</span></label>
+                        <input class="form-control timepicker-12hr" asp-for="StartTime" type="text" placeholder="@Html.SmartLocalize("hour : minute")">
+                        <span asp-validation-for="StartTime" id="StartTimeError" class="text-danger" style="display:none;"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label class="form-label" asp-for="EndTime">@Html.SmartLocalize("End Time")<span style="color:red;">&nbsp;*</span></label>
+                        <input class="form-control timepicker-12hr" asp-for="EndTime" type="text" placeholder="@Html.SmartLocalize("hour : minute")">
+                        <span asp-validation-for="EndTime" id="EndTimeError" class="text-danger" style="display:none;"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-md-6 d-inline-flex align-items-center">
+                            <label class="form-check-label me-2" asp-for="IsLateCount">@Html.SmartLocalize("Disable Late Count")</label>
+                            <div class="form-check form-switch ">
+                                <input class="form-check-input mt-2" type="checkbox" asp-for="IsLateCount">
+                            </div>
+                            <label class="form-check-label me-2" asp-for="IsLateCount">@Html.SmartLocalize("Enable Late Count")</label>
+                        </div>
+
+                        <div class="col-md-6 d-none" id="addShift-GraceTimeDiv">
+                            <label class="form-label" for="GraceTime">@Html.SmartLocalize("Grace Time")</label>
+                            <div class="input-group">
+                                <input class="form-control" type="number" asp-for="GraceTimeHour" placeholder="@Html.SmartLocalize("Hour")" />
+                                <span class="input-group-text">Hour</span>
+                                <input class="form-control" type="number" asp-for="GraceTimeMinute" placeholder="@Html.SmartLocalize("Minute")" />
+                                <span class="input-group-text">Minute</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                </div>
+
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-md-6 d-inline-flex align-items-center">
+                            <label class="form-check-label me-2" asp-for="IsRestrictFlexibleInTime">@Html.SmartLocalize("Restrict early In Time")</label>
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" asp-for="IsRestrictFlexibleInTime">
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 d-none" id="addShift-PunchCountFromDiv">
+                            <label class="form-label" for="PunchCountFrom">@Html.SmartLocalize("In Punch Count Before Shift")</label>
+                            <div class="input-group">
+                                <input class="form-control" asp-for="EarlyInTimeHour" type="number" placeholder="Hours">
+                                <span class="input-group-text">Hour</span>
+                                <input class="form-control" asp-for="EarlyInTimeMinute" type="number" placeholder="Minutes">
+                                <span class="input-group-text">Minute</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-md-6 d-inline-flex align-items-center">
+                            <label class="form-check-label me-2" asp-for="IsRestrictFlexibleOutTime">@Html.SmartLocalize("Restrict Late Out Time")</label>
+                            <div class="form-check form-switch ">
+                                <input class="form-check-input" type="checkbox" asp-for="IsRestrictFlexibleOutTime">
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 d-none" id="addShift-PunchCountOutDiv">
+                            <label class="form-label" for="PunchCountOut">@Html.SmartLocalize("Out Punch Count After Shift")</label>
+                            <div class="input-group">
+                                <input class="form-control" asp-for="EarlyOutTimeHour" type="number" placeholder="Hours">
+                                <span class="input-group-text">Hour</span>
+                                <input class="form-control" asp-for="EarlyOutTimeMinute" type="number" placeholder="Minutes">
+                                <span class="input-group-text">Minute</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12">
+                    <div class="mb-2">
+                        <table>
+                            <tr>
+                                <td>
+                                    <label class="form-check-label me-2" asp-for="IsAutomaticORManualBreakTime">@Html.SmartLocalize("Automatic Break Time")</label>
+                                </td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input bg-success mt-2" type="checkbox" asp-for="IsAutomaticORManualBreakTime">
+                                    </div>
+                                </td>
+                                <td>
+                                    <label class="form-check-label me-2" asp-for="IsAutomaticORManualBreakTime">@Html.SmartLocalize("Manual Break Time")</label>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="p-3 mb-2 border d-none rounded-3" id="addShift-BreakTimeDiv">
+                    <div class="d-flex col-md-12  px-3">
+                        <div class="col-md-4 me-3">
+                            <div class="mb-3">
+                                <label class="form-label" for="organizerSingle">@Html.SmartLocalize("Break Time")</label>
+                                <div class="input-group">
+                                    <input class="form-control" asp-for="MealBreakTimeHour" type="number" placeholder="@Html.SmartLocalize("Hour")" />
+                                    <span class="input-group-text">Hour</span>
+                                    <input class="form-control" asp-for="MealBreakTimeMinute" type="number" placeholder="@Html.SmartLocalize("Minute")" />
+                                    <span class="input-group-text">Minute</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 me-2">
+                            <div class="mt-5 ">
+                                <input class="form-check-input" asp-for="IsMealBreakCompulsaryOrComplementaryDeductWithShift" name="IsMealBreakCompulsaryOrComplementaryDeductWithShift" id="addShift-CompulsaryDeduct" type="radio" value="false" />
+                                <label class="form-check-label" for="addShift-CompulsaryDeduct">@Html.SmartLocalize("Compulsary Deduct With Shift")</label>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 ">
+                            <div class="mt-5">
+                                <input class="form-check-input" asp-for="IsMealBreakCompulsaryOrComplementaryDeductWithShift" name="IsMealBreakCompulsaryOrComplementaryDeductWithShift" id="addShift-Complementary" type="radio" value="true" />
+                                <label class="form-check-label" for="addShift-Complementary">@Html.SmartLocalize("Complementory With Shift")</label>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="d-flex justify-content-start">
+                        <div>
+                            <label class="form-check-label me-2 d-none" asp-for="IsAllowStartAndEndTime" id="addShift-DenyStartEndTime">@Html.SmartLocalize("Deny Start and End Time")</label>
+                        </div>
+                        <div class="form-check form-switch flex-row">
+                            <label class="form-check-label me-2" asp-for="IsAllowStartAndEndTime" id="addShift-AllowStartEndTime">@Html.SmartLocalize("Allow Start and End Time")</label>
+                            <input class="form-check-input" type="checkbox" asp-for="IsAllowStartAndEndTime">
+                        </div>
+                    </div>
+
+                    <div class=" p-3 d-none" id="addShift-StartEndTimeDiv">
+                        <div class="d-flex col-md-12  px-3">
+                            <div class="col-md-3 me-4">
+                                <div class="mb-3">
+                                    <label class="form-label" asp-for="MealBreakStartTime">@Html.SmartLocalize("Start Time")</label>
+                                    <input class="form-control timepicker-12hr" asp-for="MealBreakStartTime" type="text" placeholder="@Html.SmartLocalize("hour : minute")">
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <div class="">
+                                    <label class="form-label" asp-for="MealBreakEndTime">@Html.SmartLocalize("End Time")</label>
+                                    <input class="form-control timepicker-12hr" asp-for="MealBreakEndTime" type="text" placeholder="@Html.SmartLocalize("hour : minute")">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12">
+                    <div class="d-flex justify-content-start mb-3">
+                        <div>
+                            <label class="form-check-label me-2 d-none" asp-for="IsAllowOvertime" id="addShift-DisableOvertime">@Html.SmartLocalize("Disable Overtime")</label>
+                        </div>
+                        <div class="form-check form-switch flex-row">
+                            <label class="form-check-label me-2" asp-for="IsAllowOvertime" id="addShift-AllowOvertime">@Html.SmartLocalize("Allow Overtime")</label>
+                            <input class="form-check-input" type="checkbox" asp-for="IsAllowOvertime">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row d-none" id="addShift-OvertimeDiv">
+                    <div class="d-flex justify-content-between border rounded-3">
+                        <div class="col-md-4 me-3">
+                            <div class="mb-3">
+                                <label class="form-label" for="organizerSingle">@Html.SmartLocalize("Minimum working time eligable for overtime")</label>
+                                <div class="input-group">
+                                    <input class="form-control" asp-for="MinimumWorkingTimeHour" type="number" placeholder="@Html.SmartLocalize("Hour")" />
+                                    <span class="input-group-text">Hour</span>
+                                    <input class="form-control" asp-for="MinimumWorkingTimeMinute" type="number" placeholder="@Html.SmartLocalize("Minute")" />
+                                    <span class="input-group-text">Minute</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 me-3">
+                            <div class="mb-4">
+                                <label class="form-label" for="organizerSingle">@Html.SmartLocalize("Minimum Required Overtime")</label>
+                                <div class="input-group">
+                                    <input class="form-control" asp-for="MinimumRequiredOvertimeHour" type="number" placeholder="@Html.SmartLocalize("Hour")" />
+                                    <span class="input-group-text">Hour</span>
+                                    <input class="form-control" asp-for="MinimumRequiredOvertimeMinute" type="number" placeholder="@Html.SmartLocalize("Minute")" />
+                                    <span class="input-group-text">Minute</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="mb-1">
+                                <label class="form-label" for="organizerSingle">@Html.SmartLocalize("Maximum Allowed Overtime")</label>
+                                <div class="input-group">
+                                    <input class="form-control" asp-for="MaximumAllowedOvertimeHour" type="number" placeholder="@Html.SmartLocalize("Hour")" />
+                                    <span class="input-group-text">Hour</span>
+                                    <input class="form-control" asp-for="MaximumAllowedOvertimeMinute" type="number" placeholder="@Html.SmartLocalize("Minute")" />
+                                    <span class="input-group-text">Minute</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 mt-2">
+                <div class="row g-3 justify-content-end">
+                    <div class="col-auto">
+                        <button type="reset" class="btn btn-phoenix-primary px-5" id="addShift-resetBtn">@Html.SmartLocalize("Reset")</button>
+                    </div>
+                    <div class="col-auto">
+                        <button type="submit" class="btn btn-primary px-5 px-sm-15" id="addShift-saveBtn">@Html.SmartLocalize("Save")</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

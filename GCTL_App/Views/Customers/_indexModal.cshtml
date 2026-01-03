@@ -1,0 +1,104 @@
+﻿﻿@using GCTL.Core.ViewModels.CRM.Customer
+@model CustomerVM
+<style>
+    .nav-tabs {
+        border: none !important;
+        background: #fff;
+        border-radius: 0.75rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        padding: 0.5rem;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .nav-tabs .nav-item {
+        margin-right: 0.5rem;
+    }
+
+    .nav-tabs .nav-link {
+        border: none !important;
+        color: #6c757d;
+        border-radius: 0.5rem;
+        padding: 0.5rem 1.25rem;
+        transition: all 0.2s ease-in-out;
+        font-weight: 500;
+        background-color: transparent;
+    }
+
+    .nav-tabs .nav-link:hover {
+        background-color: #f8f9fa;
+        color: #0d6efd;
+    }
+
+    .nav-tabs .nav-link.active {
+        background-color: #0d6efd;
+        color: #fff !important;
+        box-shadow: 0 2px 6px rgba(13, 110, 253, 0.25);
+    }
+
+
+</style>
+<div class="container py-3">
+
+        <div class="card-body p-0">
+            <ul class="nav nav-tabs ps-2 my-2 border-0 bg-body-highlight rounded shadow-sm">
+                <li class="nav-item">
+                    <button class="nav-link active fw-semibold" id="customer-tab"
+                            type="button" role="tab" data-bs-target="#customer" data-bs-toggle="tab">
+                        Customer
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link fw-semibold" id="branch-tab"
+                            type="button" role="tab" data-bs-target="#branch" data-bs-toggle="tab">
+                        Branch
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link fw-semibold" id="warehouse-tab"
+                            type="button" role="tab" data-bs-target="#warehouse" data-bs-toggle="tab">
+                        Warehouse
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link fw-semibold" id="shipping-tab"
+                            type="button" role="tab" data-bs-target="#shipping" data-bs-toggle="tab">
+                        Shipping
+                    </button>
+                </li>
+            </ul>
+
+            <!------ tab content ----------->
+            <div class="tab-content">
+                <div class="tab-pane fade" id="branch" role="tabpanel" aria-labelledby="branch-tab" data-init="initBranchForm">
+                    @await Html.PartialAsync("_branch")
+                   @* <partial name="_branch"/> *@
+                </div>
+                <div class="tab-pane fade show active" id="customer" role="tabpanel" aria-labelledby="customer-tab" data-init="initCustomerForm">
+                    @await Html.PartialAsync("_customer")
+                    @* <partial name="_customer"/> *@
+                </div>
+                <div class="tab-pane fade" id="warehouse" role="tabpanel" aria-labelledby="warehouse-tab" data-init="initWarehouseForm">
+                    @await Html.PartialAsync("_warehouse")
+                    @* <partial name="_customer"/> *@
+                </div>
+                <div class="tab-pane fade" id="shipping" role="tabpanel" aria-labelledby="shipping-tab" data-init="initShippingForm">
+                    @await Html.PartialAsync("_shipping")
+                    @* <partial name="_customer"/> *@
+                </div>
+            </div>
+        </div>
+</div>
+
+@* <script>
+    window.addEventListener('DOMContentLoaded', function() {
+        window.initFormsForTabs();
+    });
+</script> *@
+@* <script src="~/js/pages/CRM/Customer/common.js"></script> *@
+<script src="~/js/pages/CRM/intlTelInput.min.js"></script>
+<script src="~/js/pages/CRM/utils.js"></script>
+@section Scripts {
+    @* <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBgZTw6AA9Lc3EKX47xObpNOdJ2vFQ0B0w&libraries=places"></script> *@
+
+}

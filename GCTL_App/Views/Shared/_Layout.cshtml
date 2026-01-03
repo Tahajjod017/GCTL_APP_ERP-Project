@@ -1,0 +1,203 @@
+﻿@using GCTL.Core.Configurations
+@using GCTL_App.ViewComponents
+@inject Microsoft.Extensions.Options.IOptions<ApplicationSettings> AppSettings
+@inject IBrandingAssetService BrandingAssetService
+
+@using GCTL.Core.Helpers.FeviconDynamic
+@{
+    var date = DateTime.Now.Year;
+}
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-navigation-type="default" data-navbar-horizontal-shape="default">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> @Html.SmartLocalize("GCTL-HRM") &nbsp; @ViewData["Title"]</title>
+    @await Html.FaviconLinkAsync(User, BrandingAssetService)
+    <!-- Vendor CSS -->
+    <link href="~/js/vendors/simplebar/simplebar.min.css" rel="stylesheet" />
+    <link href="~/js/vendors/choices/choices.min.css" rel="stylesheet" />
+    <link href="~/js/layout/select2/css/select2.min.css" rel="stylesheet" />
+    <link href="~/js/vendors/flatpickr/flatpickr.min.css" rel="stylesheet" />
+    <link href="~/js/vendors/dropzone/dropzone.css" rel="stylesheet" />
+    <link href="~/js/vendors/leaflet/leaflet.css" rel="stylesheet" />
+    <link href="~/js/vendors/leaflet.markercluster/markercluster.default.css" rel="stylesheet" />
+    <link href="~/js/vendors/leaflet.markercluster/markercluster.css" rel="stylesheet" />
+    <!-- CoreUI CSS -->
+    <link href="~/js/layout/coreui/coreui.min.css" rel="stylesheet" />
+	<!-- Theme CSS -->
+    <link href="~/css/theme.min.css" rel="stylesheet" id="style-default" />
+    <link href="~/css/user.min.css" rel="stylesheet" id="user-style-default" />
+    <link href="~/css/theme-rtl.css" rel="stylesheet" id="style-rtl" />
+    <link href="~/css/user-rtl.min.css" rel="stylesheet" id="user-style-rtl" />
+    <link href="~/js/layout/toastr.js/toastr.min.css" rel="stylesheet" />
+    <link href="~/css/site.css" rel="stylesheet" />
+    <!-- ✅ jQuery Date Range Picker CSS  added By 404-->
+	<link href="~/js/layout/jquery-date-range-picker/daterangepicker.min.css" rel="stylesheet" />
+    <link href="~/lib/intl-tel-input/build/css/intltelinput.min.css" rel="stylesheet" />
+    <link href="~/css/Layout.css" rel="stylesheet" />
+
+    <style>
+        .choices {
+            margin-bottom: 2px;
+        }
+        .flatpickr-calendar.noCalendar.hasTime .flatpickr-time {
+            height: auto;
+            background: #f9f9f9;
+        }
+        /*  added By 404 */
+        .req::after {
+            content: '*';
+            color: red;
+            margin-left: 2px;
+        }
+
+        .form-multi-select-dropdown .form-multi-select-options {
+            max-height: 300px; /* You can adjust this height */
+            overflow-y: auto;
+        }
+
+        /* Calendar Start */
+        .flatpickr-calendar {
+            background-color: #fff !important;
+        }
+
+        span.flatpickr-weekday, .flatpickr-weekdaycontainer, .flatpickr-months .flatpickr-month {
+            background-color: #fff !important;
+            color: var(--phoenix-body-color) !important;
+        }
+
+            .flatpickr-months .flatpickr-month .flatpickr-current-month {
+                background-color: #fff !important;
+                font-size: 1.5625rem;
+            }
+
+                .flatpickr-months .flatpickr-month .flatpickr-current-month .flatpickr-monthDropdown-months {
+                    font-weight: 700;
+                    background-color: rgba(0, 0, 0, 0);
+                    color: #141824;
+                    /* font-size: large; */
+                }
+
+        /* Calendar End */
+
+        .date-input {
+            width: 100%;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 13px;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .date-picker-wrapper .footer {
+            display: none !important;
+        }
+
+        /* .navbar-vertical.navbar-expand-lg ~ .navbar-top ~ .content {
+            padding-left: 0.5rem;
+            padding-right: 0.5rem;
+            margin-left: 15.875rem;
+        } */
+
+    </style>
+    @RenderSection("Styles", required: false)
+</head>
+
+<body>
+    <div class="col-auto">
+        <main class="main">
+            @await Component.InvokeAsync(typeof(MenuViewComponents))
+            <partial name="_Header" />
+
+            @*<div class="content card px-2" style="background: whitesmoke">*@
+            <div class="content card bg-body-highlight px-2">
+           
+                <div id="mainContent">
+                    @RenderBody()
+                </div>
+                <partial name="_loadingIndicator" />
+                <footer class="footer position-absolute bg-body-highlight">
+                    <div class="row g-0 justify-content-between align-items-center h-100">
+                        <div class="col-12 col-sm-auto text-center">
+                            <p class="mt-sm-0 text-body mb-0 mt-2">
+                                @Html.SmartLocalize("Thank you for creating with GCTL")
+                                <span class="d-none d-sm-inline-block mx-1">|</span>
+                                <br class="d-sm-none" />@date &copy;
+                                <a class="mx-1" href="http://gctlinfosys.com" target="_blank">@Html.SmartLocalize("GCTL")</a>
+                            </p>
+                        </div>
+                        <div class="col-12 col-sm-auto text-center">
+                            <p class="text-body-tertiary mb-0 text-opacity-85">v1.19.0</p>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+
+            <partial name="_SearchBoxModal" />
+           
+        </main>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <!-- Core Libraries -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/js/vendors/popper/popper.min.js"></script>
+    <script src="~/js/vendors/bootstrap/bootstrap.min.js"></script>
+    <script src="~/js/vendors/dropzone/dropzone-min.js"></script>
+    <!-- Vendor Plugins -->
+    <script src="~/js/vendors/simplebar/simplebar.min.js"></script>
+    <script src="~/js/vendors/anchorjs/anchor.min.js"></script>
+    <script src="~/js/vendors/is/is.min.js"></script>
+    <script src="~/js/vendors/fontawesome/all.min.js"></script>
+    <script src="~/js/vendors/lodash/lodash.min.js"></script>
+    <script src="~/js/vendors/feather-icons/feather.min.js"></script>
+    <script src="~/js/vendors/dayjs/dayjs.min.js"></script>
+    <script src="~/js/vendors/choices/choices.min.js"></script>
+    @* <script src="~/js/layout/select2/js/select2.min.js"></script> *@
+    <script src="~/js/layout/select2/js/select2.full.min.js"></script>
+    <script src="~/js/vendors/flatpickr/flatpickr.min.js"></script>
+	<script src="~/js/layout/toastr.js/toastr.min.js"></script>
+    <script src="~/js/vendors/echarts/echarts.min.js"></script>
+    <script src="~/js/vendors/leaflet/leaflet.js"></script>
+    <script src="~/js/vendors/leaflet.markercluster/leaflet.markercluster.js"></script>
+    <script src="~/js/vendors/leaflet.tilelayer.colorfilter/leaflet-tilelayer-colorfilter.min.js"></script>
+
+
+    <!-- CoreUI JavaScript -->
+    <script src="~/js/layout/coreui/coreui.bundle.min.js"></script>
+
+    <!-- App Configuration -->
+    <script src="~/js/config.js"></script>
+    <script src="~/js/phoenix.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    
+    <!-- choice Manager -->
+    <script src="~/js/layout/choicemanager.js"></script>
+	<script src="~/js/layout/flatpickerauto.js"></script>
+	<script src="~/js/layout/inputvalidationmanager.js"></script>
+    <script src="~/js/layout/DynaqmicTable/DynamicTable.js"></script>
+
+
+    <!-- Layout Scripts -->
+    <script src="~/js/layout/language/language.js"></script>
+    <script src="~/js/layout/layout.js"></script>
+
+    <!-- Layout Scripts For Date Format 404 -->
+    <script src="~/js/pages/datepickercustom/datepickercustomby404.js"></script>
+    <script src="~/js/pages/allnotifications/notifications.js"></script>
+    <!-- ✅ Moment.js (required by daterangepicker) 404 -->
+	<script src="~/js/layout/moment.js/moment.min.js"></script>
+
+    <!-- ✅ jQuery Date Range Picker JS  404-->
+	<script src="~/js/layout/jquery-date-range-picker/jquery.daterangepicker.min.js"></script>
+    <script src="~/js/pages/CRM/Customer/lazyLoader.js"></script>
+    <script src="~/js/pages/CRM/Customer/CustomeToaster.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

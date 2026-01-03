@@ -1,0 +1,441 @@
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutAccessDenied.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-doc469ro0c] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-doc469ro0c] {
+  color: #0077cc;
+}
+
+.btn-primary[b-doc469ro0c] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-doc469ro0c], .nav-pills .show > .nav-link[b-doc469ro0c] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-doc469ro0c] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-doc469ro0c] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-doc469ro0c] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-doc469ro0c] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-doc469ro0c] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutEmailOtpPage.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-fm4tok48ee] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-fm4tok48ee] {
+  color: #0077cc;
+}
+
+.btn-primary[b-fm4tok48ee] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-fm4tok48ee], .nav-pills .show > .nav-link[b-fm4tok48ee] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-fm4tok48ee] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-fm4tok48ee] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-fm4tok48ee] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-fm4tok48ee] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-fm4tok48ee] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutLockScreenPage.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-txs455lv7v] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-txs455lv7v] {
+  color: #0077cc;
+}
+
+.btn-primary[b-txs455lv7v] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-txs455lv7v], .nav-pills .show > .nav-link[b-txs455lv7v] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-txs455lv7v] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-txs455lv7v] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-txs455lv7v] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-txs455lv7v] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-txs455lv7v] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutLogin.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-zff3bb6ze0] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-zff3bb6ze0] {
+  color: #0077cc;
+}
+
+.btn-primary[b-zff3bb6ze0] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-zff3bb6ze0], .nav-pills .show > .nav-link[b-zff3bb6ze0] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-zff3bb6ze0] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-zff3bb6ze0] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-zff3bb6ze0] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-zff3bb6ze0] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-zff3bb6ze0] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutRegister.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-ej8uekf7un] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-ej8uekf7un] {
+  color: #0077cc;
+}
+
+.btn-primary[b-ej8uekf7un] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-ej8uekf7un], .nav-pills .show > .nav-link[b-ej8uekf7un] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-ej8uekf7un] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-ej8uekf7un] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-ej8uekf7un] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-ej8uekf7un] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-ej8uekf7un] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutResetPassword.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-26hfr79di8] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-26hfr79di8] {
+  color: #0077cc;
+}
+
+.btn-primary[b-26hfr79di8] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-26hfr79di8], .nav-pills .show > .nav-link[b-26hfr79di8] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-26hfr79di8] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-26hfr79di8] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-26hfr79di8] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-26hfr79di8] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-26hfr79di8] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/LoginLayouts/_LayoutTwoFA.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-1dsi74harw] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-1dsi74harw] {
+  color: #0077cc;
+}
+
+.btn-primary[b-1dsi74harw] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-1dsi74harw], .nav-pills .show > .nav-link[b-1dsi74harw] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-1dsi74harw] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-1dsi74harw] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-1dsi74harw] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-1dsi74harw] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-1dsi74harw] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-qs0s05yroy] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-qs0s05yroy] {
+  color: #0077cc;
+}
+
+.btn-primary[b-qs0s05yroy] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-qs0s05yroy], .nav-pills .show > .nav-link[b-qs0s05yroy] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-qs0s05yroy] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-qs0s05yroy] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-qs0s05yroy] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-qs0s05yroy] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-qs0s05yroy] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/GCTL_App/Views/Shared/_LayoutForceChangePassword.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-ljc3pt7y6q] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-ljc3pt7y6q] {
+  color: #0077cc;
+}
+
+.btn-primary[b-ljc3pt7y6q] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-ljc3pt7y6q], .nav-pills .show > .nav-link[b-ljc3pt7y6q] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-ljc3pt7y6q] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-ljc3pt7y6q] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-ljc3pt7y6q] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-ljc3pt7y6q] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-ljc3pt7y6q] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

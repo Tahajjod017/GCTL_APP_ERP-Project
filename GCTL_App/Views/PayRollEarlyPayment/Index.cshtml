@@ -1,0 +1,16 @@
+﻿@model GCTL_App.ViewModels.PayRollManagements.LoanManagent.PayRollEarlyPaymentPage
+<partial name="_Table"/>
+<partial name="_Edit"/>
+@await Html.PartialAsync("_Save", Model.Save)
+
+<partial name="_ConfirmDelete" />
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script src="~/js/pages/payrollmanagements/LoanManagements/PayRollEarlyPayment.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/plugins/monthSelect/index.js"></script>
+}

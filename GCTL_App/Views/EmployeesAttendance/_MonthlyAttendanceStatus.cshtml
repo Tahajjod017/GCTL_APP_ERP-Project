@@ -1,0 +1,246 @@
+﻿
+@*
+    For more information on enabling MVC for empty projects, visit http://go.microsoft.com/fwlink/?LinkID=397860
+*@
+<link href="~/css/responsivecode/attendencestatus.css" rel="stylesheet" />
+<style>
+    #days-counter {
+        background-color: var(--bs-body-bg);
+        border: 1px solid var(--bs-border-color);
+    }
+
+</style>
+<div class="row my-4 ">
+    <div class="col-12 col-lg-12 col-md-12 flex-column">
+        <div class="row g-3 row-deck">
+
+            @* <div class="col-12 col-xl-4 col-md-4">
+                <div class="card">
+                    <div class="card-header py-3">
+                        <h4 class="text-body-emphasis">Monthly Attendance Status(@DateTime.Now.ToString("MMMM"))</h4>
+                    </div>
+                    <div class="card-body">
+                        <div id="employee-attendance-status-piechart" style="position: relative; height: 20rem; overflow: hidden;"></div>
+                    </div>
+                    <div class="days-counter" id="days-counter">
+                        <span class="days_present" id="days-present">14</span>
+                        <span class="days_caption" id="days-caption">out of 30 days</span>
+                    </div>
+                </div>
+            </div> *@
+            <div class="col-12 col-md-6 col-xl-4">
+                <div class="card h-100">
+                    <div class="card-header py-3 text-center text-md-start">
+                        <h4 class="text-body-emphasis mb-0">
+                            Monthly Attendance Status <span class="text-secondary" id="month-label">(October)</span>
+                        </h4>
+                    </div>
+
+                    <div class="card-body">
+                        <div id="employee-attendance-status-piechart"
+                             style="position: relative; height: 20rem; overflow: hidden;"></div>
+                    </div>
+
+                    <!-- Minimal days counter (centered, no box) -->
+                    <div class="card-footer bg-transparent border-0 text-center py-3">
+                        <div id="days-counter" class="d-flex flex-column align-items-center">
+                            <span id="days-present" class="fw-bold fs-4 text-dark">13</span>
+                            <span id="days-caption" class="text-secondary small fw-semibold">out of 31 days</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        
+            
+            
+            <div class="col-12 col-xl-2 col-md-2">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="card-title mb-1">
+                            <h3 class="text-body-emphasis">Recent Activity</h3>
+                        </div>
+                        <div class="timeline-vertical timeline-with-details" id="timelineContainer">
+                            <!-- Timeline items will be inserted here dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+ 
+
+      
+       @*      //compareBarchart *@
+
+            <div class="col-12 col-xl-6 col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                       
+                        <div id="employee-attendance-status-compare-barchart" style="position: relative; height: 20rem; overflow: hidden;"></div>
+                    </div>
+                </div>
+            </div>
+
+          
+
+        @*     linechart1 *@
+
+            <div class="col-12 col-xl-12 col-md-12">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="card-header py-3 text-center text-md-start">
+                            <h4 class="text-body-emphasis mb-0">
+                                Yearly Attendance Status <span class="text-secondary" id="yearly-label"></span>
+                            </h4>
+                        </div>
+                        <div id="yearly-employee-attendance-status-linechart1" style="position: relative; height: 20rem; overflow: hidden;"></div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</div>
+
+<script>
+        //linechart
+    // Function to render the "Yearly Attendance Status" line chart with dynamic JSON data
+    function renderAttendanceLineChart(data) {
+        var dom = document.getElementById('yearly-employee-attendance-status-linechart');
+        var myChart = echarts.init(dom, null, {
+            renderer: 'canvas',
+            useDirtyRect: false
+        });
+
+        var option = {
+            title: {
+                text: 'Attendance Status',
+                subtext: 'Latest Year'
+            },
+            tooltip: {
+                trigger: 'axis'
+            },
+            legend: {
+                data: ['Present', 'Absent', 'Late Entry', 'Early Leave', 'Casual Leave', 'Medical Leave']
+            },
+            grid: {
+                left: '3%',
+                right: '4%',
+                bottom: '4%',
+                containLabel: true
+            },
+            toolbox: {
+                feature: {
+                    saveAsImage: {}
+                }
+            },
+            xAxis: {
+                type: 'category',
+                boundaryGap: false,
+                data: data.months // Data for the months
+            },
+            yAxis: {
+                type: 'value'
+            },
+            series: [
+                {
+                    name: 'Casual Leave',
+                    type: 'line',
+                    stack: 'Total',
+                     itemStyle: {
+                    color: '#17A2B8'  // Set color
+                },
+                    data: data.casualLeave
+                },
+                {
+                    name: 'Medical Leave',
+                    type: 'line',
+                    stack: 'Total',
+                    itemStyle: {
+                    color: '#28A745'  // Set color
+                     },
+                    data: data.medicalLeave
+                },
+                {
+                    name: 'Early Leave',
+                    type: 'line',
+                    stack: 'Total',
+                        itemStyle: {
+                        color: '#FFA500'  // Set color
+                    },
+                    data: data.earlyLeave
+                },
+                {
+                    name: 'Late Entry',
+                    type: 'line',
+                    stack: 'Total',
+                        itemStyle: {
+                                        color: 'red'  // Set color
+                                    },
+                    data: data.lateEntry
+                },
+                {
+                    name: 'Absent',
+                    type: 'line',
+                    stack: 'Total',
+                        itemStyle: {
+                            color: '#B0B0B0'  // Set color
+                        },
+                    data: data.absent
+                },
+                {
+                    name: 'Present',
+                    type: 'line',
+                    stack: 'Total',
+                        itemStyle: {
+                            color: '#4A90E2'  // Set color
+                        },
+                    data: data.present
+                }
+            ]
+        };
+
+        // Set the chart options
+        myChart.setOption(option);
+
+        // Resize the chart on window resize
+        window.addEventListener('resize', myChart.resize);
+    }
+        function renderAttendanceBarChartControllers() {
+        $.ajax({
+            url: '/EmployeesAttendance/GetEmployeeStatusYearReport',  // Your backend endpoint to fetch the pre-calculated session data
+            type: 'GET',  // HTTP method (GET, POST, etc.)
+            dataType: 'json',  // Expected response type
+            success: function (response) {
+                if (response) {
+                    // Update session hours using pre-calculated data
+                    //  updateAttendancePieChart(response.present, response.absent, response.late, response.early);
+                    renderAttendanceLineChart(response);
+
+                } else {
+                    console.error("Invalid data received");
+                }
+            },
+            error: function (xhr, status, error) {
+                console.error("Error fetching session data: ", error);
+            }
+        });
+    }
+    // Example of passing dynamic data as a JSON object
+    var jsonData = {
+        "months": ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+        "casualLeave": [1, 2, 0, 2, 1, 1, 1, 0, 2, 0, 1, 1],
+        "medicalLeave": [1, 1, 0, 2, 0, 1, 0, 0, 1, 4, 0, 1],
+        "earlyLeave": [4, 2, 1, 3, 2, 3, 2, 3, 2, 3, 2, 1],
+        "lateEntry": [2, 2, 2, 2, 2, 1, 1, 1, 2, 3, 1, 1],
+        "absent": [3, 2, 1, 3, 2, 1, 0, 1, 2, 3, 1, 1],
+        "present": [20, 21, 19, 21, 18, 20, 21, 19, 21, 18, 20, 21]
+    };
+
+    // Call the function with the dynamic data (this can be done on the fly)
+    //renderAttendanceLineChart(jsonData);
+</script>

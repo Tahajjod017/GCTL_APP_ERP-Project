@@ -1,0 +1,16 @@
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\bin\Debug\net8.0\GCTL.Core.deps.json
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\bin\Debug\net8.0\GCTL.Core.dll
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\bin\Debug\net8.0\GCTL.Core.pdb
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\bin\Debug\net8.0\GCTL.Data.dll
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\bin\Debug\net8.0\GCTL.Data.pdb
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.csproj.AssemblyReference.cache
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.AssemblyInfoInputs.cache
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.AssemblyInfo.cs
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.csproj.CoreCompileInputs.cache
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.sourcelink.json
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.csproj.Up2Date
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.dll
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\refint\GCTL.Core.dll
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\GCTL.Core.pdb
+D:\GCTL_Infosys\Gctl _ERP New\gctl_erp\GCTL.Core\obj\Debug\net8.0\ref\GCTL.Core.dll

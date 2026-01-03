@@ -1,0 +1,830 @@
+﻿@model GCTL.Core.ViewModels.AttendanceManagement.AttendenceReportAlls.AttendanceEmployeeReportVM
+@{
+    var departments = ViewBag.DepartmentDD as List<GCTL.Core.ViewModels.CommonSelectVM>;
+    var employees = ViewBag.EmployeeList as List<GCTL.Core.ViewModels.CommonSelectVM>;
+
+}
+
+@{
+    var mainTab = "YearlyReport";
+    
+}
+
+<partial name="~/Views/Shared/AttendenceReportNavs/_attendenceReportMenuTabs.cshtml" model="mainTab" />
+
+
+
+    <div class="col-sm-12">
+        <div class="card mb-3 border-0">
+            <div class="card-body">
+                <!-- Data searching -->
+                <div class="card-header d-flex align-items-center justify-content-between flex-wrap row-gap-3 mb-4">
+
+                    <h4 class="mb-1">Yearly Employee Attendance</h4>
+                    <div class="d-flex my-xl-auto right-content align-items-center flex-wrap row-gap-3">
+
+                    <div class="dropdown me-3">
+                        <select class="form-select choiceDD" asp-items="@ViewBag.OrganizationDD as SelectList" id="organizationid" name="OrganizationID">
+                            <option value="">Select Company</option>
+                        </select>
+                    </div>
+                    <div class="dropdown me-2">
+                        <select class="form-multi-select" asp-for="DepartmentIDs"
+                                multiple data-coreui-selection-type="counter"
+                                data-coreui-placeholder="@Html.SmartLocalize("Select Department")..."
+                                data-coreui-search="true">
+                            @foreach (var group in departments.GroupBy(e => e.GroupName))
+                            {
+                                <optgroup label="@group.Key">
+                                    @foreach (var emp in group)
+                                    {
+                                        <option value="@emp.Id">@emp.Name</option>
+                                    }
+                                </optgroup>
+                            }
+                        </select>
+                    </div>
+
+
+                    <div class="dropdown me-2">
+                        <select class="form-multi-select" asp-for="EmployeeIDs"
+                                multiple data-coreui-selection-type="counter"
+                                data-coreui-placeholder="@Html.SmartLocalize("Select Employee")..."
+                                data-coreui-search="true">
+                            @foreach (var group in employees.GroupBy(e => e.GroupName))
+                            {
+                                <optgroup label="@group.Key">
+                                    @foreach (var emp in group)
+                                    {
+                                        <option value="@emp.Id">@emp.Name</option>
+                                    }
+                                </optgroup>
+                            }
+                        </select>
+                    </div>
+
+                        <div class="dropdown me-3">
+                            <select class="form-select" id="organizerSingle3" data-choices="data-choices" size="1" required="required" name="organizerSingle" data-options='{"removeItemButton":true,"placeholder":true}'>
+                                <option value="">Select Year</option>
+                                <option>2014</option>
+                                <option>2015</option>
+                                <option>2016</option>
+                                <option>2017</option>
+                                <option>2018</option>
+                                <option>2019</option>
+                                <option>2020</option>
+                                <option>2021</option>
+                                <option>2022</option>
+                                <option>2023</option>
+                                <option>2024</option>
+                                <option>2025</option>
+                                <option>2026</option>
+                                <option>2027</option>
+                                <option>2028</option>
+                                <option>2029</option>
+                            </select>
+                        </div>
+                    <div class="dropdown">
+                        <button id="printButton" class="btn btn-phoenix-secondary rounded-3 me-1 mb-1" type="button">
+                            <span class="fas fa-print me-2" data-fa-transform="shrink-3"></span>Print
+                        </button>
+                    </div>
+
+                    </div>
+                </div>
+
+                <!-- Attendance data view -->
+               @*  <div class="border rounded mb-4">
+                    <div class="row gx-0">
+
+                        <div class="col-md col-sm-4 border-end">
+                            <div class="p-3">
+                                <span class="fw-medium mb-1 d-block">Present</span>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h5>250</h5>
+                                    <span class="badge badge-phoenix badge-phoenix-success">
+                                        <i class="ti ti-arrow-wave-right-down me-1"></i>
+                                        72%
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md col-sm-4 border-end">
+                            <div class="p-3">
+                                <span class="fw-medium mb-1 d-block">Absent</span>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h5>5</h5>
+                                    <span class="badge badge-phoenix badge-phoenix-danger">
+                                        <i class="ti ti-arrow-wave-right-down me-1"></i>
+                                        12%
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md col-sm-4 border-end">
+                            <div class="p-3">
+                                <span class="fw-medium mb-1 d-block">Casual Leave</span>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h5>15</h5>
+                                    <span class="badge badge-phoenix badge-phoenix-warning">
+                                        <i class="ti ti-arrow-wave-right-down me-1"></i>
+                                        2%
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <div class="col-md col-sm-4">
+                            <div class="p-3">
+                                <span class="fw-medium mb-1 d-block">Medical</span>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h5>4</h5>
+                                    <span class="badge badge-phoenix badge-phoenix-danger">
+                                        <i class="ti ti-arrow-wave-right-down me-1"></i>
+                                        9%
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div> *@
+            <!-- All Employee yearly attendance Table-->
+            <div id="allEmployeeYearlyAttendanceTable">
+                <div class="table-responsive">
+                    <table class="table table-bordered text-center fw-bold">
+                        <thead>
+                            <tr>
+                                <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                    <div class="d-flex align-items-center file-name-icon">
+                                        <div class="ms-1">
+                                            <h5 class="fw-bold">Month</h5>
+                                        </div>
+                                    </div>
+                                </td>
+                                <th>01</th>
+                                <th>02</th>
+                                <th>03</th>
+                                <th>04</th>
+                                <th>05</th>
+                                <th>06</th>
+                                <th>07</th>
+                                <th>08</th>
+                                <th>09</th>
+                                <th>10</th>
+                                <th>11</th>
+                                <th>12</th>
+                                <th>13</th>
+                                <th>14</th>
+                                <th>15</th>
+                                <th>16</th>
+                                <th>17</th>
+                                <th>18</th>
+                                <th>19</th>
+                                <th>20</th>
+                                <th>21</th>
+                                <th>22</th>
+                                <th>23</th>
+                                <th>24</th>
+                                <th>25</th>
+                                <th>26</th>
+                                <th>27</th>
+                                <th>28</th>
+                                <th>29</th>
+                                <th>30</th>
+                                <th>31&nbsp;</th>
+                                <th>Total Present</th>
+                                <th>Total Absence</th>
+                                <th>Total Leave</th>
+                                <th>Total Weekend</th>
+                                <th>Total Holiday</th>
+                            </tr>
+                        </thead>
+                        <tbody id="attendanceTableBody">
+                            <!-- Rows will be dynamically added here using AJAX -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+               @*  <!-- All Employee yearly attendance Table-->
+                <div id="allEmployeeYearlyAttendanceTable">
+                    <div class="table-responsive">
+                        <table class="table table-bordered text-center fw-bold">
+                            <thead>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">Month</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <th>01</th>
+                                    <th>02</th>
+                                    <th>03</th>
+                                    <th>04</th>
+                                    <th>05</th>
+                                    <th>06</th>
+                                    <th>07</th>
+                                    <th>08</th>
+                                    <th>09</th>
+                                    <th>10</th>
+                                    <th>11</th>
+                                    <th>12</th>
+                                    <th>13</th>
+                                    <th>14</th>
+                                    <th>15</th>
+                                    <th>16</th>
+                                    <th>17</th>
+                                    <th>18</th>
+                                    <th>19</th>
+                                    <th>20</th>
+                                    <th>21</th>
+                                    <th>22</th>
+                                    <th>23</th>
+                                    <th>24</th>
+                                    <th>25</th>
+                                    <th>27</th>
+                                    <th>28</th>
+                                    <th>29</th>
+                                    <th>30</th>
+                                    <th>31&nbsp;</th>
+                                    <th>Total Present</th>
+                                    <th>Total Absence</th>
+                                    <th>Total Leave</th>
+                                   
+                                </tr>
+                            </thead>
+                            <tbody id="allEmployeeYearlyAttendanceTable">
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">January</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                   
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">February</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                   
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">March</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                   
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">April</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                 
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">May</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                  
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">June</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                  
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">July</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                  
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">August</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                  
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">September</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                   
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">October</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                  
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">November</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                   
+                                </tr>
+                                <tr>
+                                    <td class="empName align-middle white-space-nowrap fw-semibold text-body-emphasis ps-2 py-1">
+                                        <div class="d-flex align-items-center file-name-icon">
+
+                                            <div class="ms-1">
+                                                <h5 class="fw-bold">December</h5>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-warning-subtle">H</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-primary">M</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger-subtle">C</td>
+                                    <td class="bg-warning">W</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-success">P</td>
+                                    <td class="bg-danger">A</td>
+                                    <td class="bg-success">P</td>
+                                    <td>20</td>
+                                    <td>03</td>
+                                    <td>01</td>
+                                   
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div> *@
+                <!-- Leave Explaination-->
+                <div class="d-flex my-3 flex-wrap border-bottom ">
+                    <div class="full-present me-2">
+                        <p class="badge text-bg-success">P</p>
+                        <span>Present</span>
+                    </div>
+                    <div class="me-2">
+                        <p class="badge text-bg-danger">A</p>
+                        <span>Absence</span>
+                    </div>
+                    <div class="me-2">
+                        <p class="badge text-bg-warning">W</p>
+                        <span>Weekend</span>
+                    </div>
+                    <div class="me-2">
+                        <p class="badge badge-phoenix badge-phoenix-warning">H</p>
+                        <span>Holyday</span>
+                    </div>
+                    <div class="me-2">
+                        <p class="badge badge-phoenix badge-phoenix-danger">C</p>
+                        <span>Casual Leave</span>
+                    </div>
+                    <div class="me-2">
+                        <p class="badge text-bg-primary">M</p>
+                        <span>Medical Leave</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+@section Scripts{
+    <script src="~/js/pages/attendancemanagement/employeereportall/yearlyreport.js"></script>
+}
