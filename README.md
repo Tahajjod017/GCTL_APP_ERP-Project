@@ -1,164 +1,247 @@
-# GCTL APP — Enterprise Resource Planning System
+# GCTL Field Services Module
 
-> A full-featured ERP web application built for **GCTL Infosys (Germany Computer and Telecommunication Limited)**, covering Human Resource Management, CRM, Employee Operations, Role-Based Access Control, and real-time notifications — all in a single unified platform.I worked on Approval Matrix and Field Services.
+> **My contribution to the GCTL ERP system** — a large-scale, multi-module Enterprise Resource Planning platform built at GCTL Infosys (Germany Computer and Telecommunication Limited), Dhaka, Bangladesh.
+>
+> This repository contains only the modules I personally designed, built, and own: **Field Services** and ** (Approval Matrix)**.
+
+---
+
+## My Role
+
+I was part of a 10-person development team working on the full GCTL ERP system during my internship at GCTL Infosys. My individual contribution covered two major modules: the Field Services system (job creation, technician dispatch, calendar, maps, activity tracking) and the Employee Advance Approval Matrix (multi-level approval routing with dynamic designation resolution).
 
 ---
 
 ## Table of Contents
 
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [System Architecture](#system-architecture)
+- [Modules I Built](#modules-i-built)
+- [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
+- [Field Services Module](#field-services-module)
+- [Employee Advance and Approval Matrix](#employee-advance-and-approval-matrix)
+- [Database Design](#database-design)
+- [Key Technical Decisions](#key-technical-decisions)
 - [Getting Started](#getting-started)
-- [Authentication](#authentication)
-- [API Documentation](#api-documentation)
-- [Configuration](#configuration)
 - [Author](#author)
 
 ---
 
-## Overview
+## Modules I Built
 
-GCTL APP is a multi-module ERP system developed during a professional internship at **GCTL Infosys, Dhaka, Bangladesh**. The system is designed to manage the full lifecycle of enterprise operations — from employee onboarding and HR workflows to CRM lead tracking and approval management.
+### 1. Field Services (FS Schema)
+A complete field job management system for dispatching technicians to client sites.
 
-The application serves both a **web interface** (ASP.NET Core MVC with Razor views) and a **REST API** layer (for mobile and third-party integration), with a shared business logic and data layer underneath.
-
----
-
-## Key Features
-
-### Human Resource Management (HRM)
-- Employee personal profiles and record management
-- Leave application, approval workflow, and balance tracking
-- Attendance tracking and reporting
-- Payroll-related data management with date-precision handling
-- Employee document storage with image processing
-
-### Approval Matrix System
-- Configurable multi-level approval workflows
-- Increased operational efficiency by automating approval routing
-- Real-time status updates via SignalR notifications
-
-### CRM (Customer Relationship Management)
-- Customer and lead management
-- Lead source and activity type tracking
-- Team assignment and organization management
-- Sales pipeline visibility
-
-### Role & Permission Management
-- Granular role-based access control (RBAC)
-- Per-controller, per-action permission assignment
-- Admin settings for system-wide configuration
-
-### Reporting & Export
-- PDF report generation (QuestPDF)
-- Excel export and import (EPPlus)
-- Action log and audit trail
-
-### Multi-language Support
-- Cookie-based language selection middleware
-- Localization context across all views
-- Default: English, with extensible language support
-
-### API Layer (Mobile Integration)
-- RESTful API controllers with JWT Bearer authentication
-- Swagger/OpenAPI documentation at `/swagger`
-- Fully separated from MVC web routes
+### 2. Employee Advance with Approval Matrix
+A configurable multi-level approval workflow engine for employee advance requests tied to field jobs.
 
 ---
 
-## System Architecture
+## Architecture
 
-The solution follows a **layered architecture** with clear separation of concerns across 4 projects:
+The solution follows GCTL Infosys's established layered architecture across 4 projects:
 
 ```
 GCTL_App.sln
 │
 ├── Libraries/
-│   ├── GCTL.Core          ← Domain layer: Models, Entities, ViewModels, Interfaces
-│   ├── GCTL.Data          ← Data layer: EF Core DbContext, Migrations, Identity
-│   └── GCTL.Service       ← Service layer: Business logic, PDF, Excel, SignalR, Email
+│   ├── GCTL.Core          ← Domain: Models, Entities, ViewModels, Interfaces
+│   ├── GCTL.Data          ← Infrastructure: EF Core DbContext, SQL Server
+│   └── GCTL.Service       ← Business Logic: Services, Pagination, Approval Engine
 │
 └── UIs/
-    └── GCTL_App           ← Presentation layer: MVC Controllers, Razor Views, APIs
+    └── GCTL_App           ← Presentation: MVC Controllers, Razor Views, APIs
 ```
 
-### Dependency Flow
-
-```
-GCTL_App  →  GCTL.Service  →  GCTL.Core
-                          →  GCTL.Data
-          →  GCTL.Core
-          →  GCTL.Data
-```
-
-The presentation layer never contains business logic. All operations flow through the service layer, keeping controllers thin and testable.
+My modules live across all four layers with strict separation. Controllers call services, services use repositories, repositories access the database. Zero business logic in controllers.
 
 ---
 
 ## Tech Stack
 
-| Category | Technology |
+| Layer | Technology |
 |---|---|
-| Framework | ASP.NET Core 8 (MVC + Web API) |
+| Framework | ASP.NET Core 8 MVC + Web API |
 | Language | C# (.NET 8) |
-| ORM | Entity Framework Core 8 |
-| Raw SQL | Dapper 2.1 |
-| Bulk Operations | EFCore.BulkExtensions 8 |
-| Database | Microsoft SQL Server |
-| Authentication | ASP.NET Core Identity + JWT Bearer + Cookie Auth |
-| Real-time | SignalR |
-| PDF Generation | QuestPDF 2025 |
-| Excel Export/Import | EPPlus 8 |
-| Image Processing | ImageSharp + SkiaSharp |
-| Date/Time | NodaTime |
-| Templating | RazorLight |
-| API Docs | Swagger / Swashbuckle |
-| UI Framework | CoreUI 5.4 |
-| Frontend | Razor Pages, HTML5, CSS3, JavaScript |
-| Testing | Selenium WebDriver |
-| Data Seeding | Bogus |
+| ORM | Entity Framework Core 8 with LINQ |
+| Raw SQL | Dapper 2.1 (for performance-critical reads) |
+| Bulk Operations | EFCore.BulkExtensions |
+| Database | Microsoft SQL Server (FS schema) |
+| Authentication | ASP.NET Core Identity + JWT + Cookie Auth |
+| Pagination | Custom generic PaginationService |
+| Real-time | SignalR (notifications) |
+| File Uploads | ImageSharp + SkiaSharp |
+| Frontend | Razor Views, JavaScript, HTML5, CoreUI 5.4 |
 
 ---
 
-## Project Structure
+## Field Services Module
 
+### What It Does
+
+The Field Services module manages the full lifecycle of field jobs — from job creation and technician assignment to live activity tracking and calendar visualization.
+
+### Controllers
+
+| Controller | Responsibility |
+|---|---|
+| `CreateJobsController` | Create, edit, and search field jobs with file attachment support |
+| `JobListsController` | Paginated job listing and calendar data endpoint |
+| `JobDetailsController` | Fetch job detail by ID, save activity steps, save team activities |
+| `FieldCalenderController` | Calendar view for scheduled jobs |
+| `MapsController` | Map view for job location visualization |
+| `EmployeeClaimController` | Employee claim management |
+
+### Service Layer — ICreateJobService
+
+The `CreateJobService` implements `ICreateJobService` and contains all business logic for field jobs. Key operations:
+
+**Job CRUD**
+- `AddAsync` — creates a new job with team members and file attachment
+- `EditAsync` — updates job details with tracking
+- `SoftDeleteAsync` — soft deletes to preserve audit trail
+
+**Dynamic Dropdowns (Select2 / Modern Dropdown Pattern)**
+- `GetPagedEmployeesAsync` — all customers with pagination and search
+- `GetCompanyEmployeesAsync` — company-type customers only
+- `GetIndividualEmployeesAsync` — individual-type customers only
+- `GetTechnicianListAsync` — employees filtered by organization for team assignment
+- `GetDivisionsAsync`, `GetStatusesAsync`, `GetJobTypesAsync` — lookup dropdowns
+- `GetJobAsync` — jobs cascaded by selected customer (nested dropdown)
+
+**Calendar and Scheduling**
+- `GetCalenderData` — returns jobs in FullCalendar-compatible JSON format filtered by date range and organization
+
+**Activity Tracking**
+- `SaveActivityAsync` — handles step-based activity workflow (Step 2 = start, Step 4 = end) with time validation against job window
+- `SaveJobTeamActivityAsync` — manages team-level start/pause/resume activity cycle using `JobTeamActivities` table with database transaction
+
+### File Upload Pattern
+
+```csharp
+// Timestamp + random suffix prevents naming collisions
+var timestamp = DateTime.UtcNow.ToString("yyyyMMddHHmmssfff");
+var random = new Random().Next(100, 999);
+var uniqueFileName = $"{timestamp}_{random}{extension}";
 ```
-GCTL_APP_ERP-Project/
-│
-├── GCTL.Core/
-│   ├── Models/                  ← Domain entities and Identity models
-│   └── ViewModels/              ← DTOs and view models per module
-│
-├── GCTL.Data/
-│   ├── AppDbContext.cs          ← EF Core DbContext with Identity
-│   └── Migrations/              ← Database migration history
-│
-├── GCTL.Service/
-│   ├── AccessPermissions/       ← Permission and access control services
-│   ├── ActionLogAudit/          ← Audit trail logging
-│   ├── AdminSettings/           ← General settings service
-│   ├── RolePermissions/         ← Role-based permission management
-│   └── [Module Services]/       ← HR, CRM, Leave, Employee, etc.
-│
-└── GCTL_App/
-    ├── Controllers/             ← MVC and API controllers
-    ├── Views/
-    │   ├── EmployeePersonal/    ← Employee profile views
-    │   ├── RolePermission/      ← Permission management views
-    │   ├── CRM/                 ← CRM module views
-    │   └── [Module Views]/
-    ├── ViewModels/              ← Presentation-layer view models
-    ├── Extensions/              ← Service registration extensions
-    ├── EmailServicesMethod/     ← Email service implementation
-    ├── wwwroot/
-    │   ├── js/pages/            ← Module-specific JavaScript
-    │   ├── css/                 ← Stylesheets
-    │   └── media/               ← Uploaded images and media
-    └── Program.cs               ← App entry point and configuration
+
+Files stored under `wwwroot/media/leads/`.
+
+---
+
+## Employee Advance and Approval Matrix
+
+### What It Does
+
+Employees in the field can request a cash advance against a specific job. The system automatically routes the approval request to the correct approver based on configurable approval settings, with support for multi-level approval chains, designation-based routing, and self-approval exception handling.
+
+### Controllers
+
+| Controller | Responsibility |
+|---|---|
+| `EmployeeAdvancedController` | Full CRUD for advance requests, paginated list, cascading dropdowns |
+| `AdvancedApprovalController` | Approval view for managers — shows all pending advances with role-based filtering |
+| `ClaimApprovalController` | Claim approval view |
+
+### Service Layer
+
+**EmployeeAdvancedService** handles the complete advance lifecycle.
+
+**AdvancedApprovalService** handles the manager approval view with dynamic sorting and multi-join EF Core queries:
+
+```csharp
+// Deep navigation in one query
+.Include(e => e.Job).ThenInclude(e => e.Customer)
+.Include(e => e.Job).ThenInclude(e => e.JobType)
+.Include(e => e.GroupEmployee).ThenInclude(e => e.Employee)
+.Include(e => e.ApprovalStatus)
+.Include(e => e.RequestedByUser)
 ```
+
+### Approval Matrix Engine (Core Logic I Built)
+
+This was the most complex piece. The approval engine resolves who approves each request dynamically at submission time.
+
+**How it works:**
+
+1. Load the employee's office info (organization, branch, immediate supervisor, senior supervisor, head of department)
+2. Fetch the matching `ApprovalSettings` record for their organization and branch, filtered by approval type ("Transport Advance Approval")
+3. Resolve each approval level — levels can be a fixed employee ID or a **designation code** (1 = Immediate Supervisor, 2 = Senior Supervisor, 3 = Head of Department)
+4. Detect if the applicant is their own approver at any level (self-approval scenario)
+5. Apply self-approval rules — if blocked, route to `SelfExceptionApprovalID`; if allowed, skip to the next level
+6. Assign the resolved `approvedByUserID` to the advance record at status "Pending" (ID 11)
+
+```csharp
+// Designation resolution — maps a code to the actual employee ID
+private async Task<int?> ResolveApprovalAsync(int? approvalId, bool isDesignation, dynamic offf)
+{
+    if (isDesignation)
+    {
+        var code = await approvaldesignation.AllActive()
+            .Where(x => x.ApprovalDesignationID == approvalId)
+            .Select(x => x.Code)
+            .FirstOrDefaultAsync();
+
+        return code switch
+        {
+            1 => offf.ImmediateSupervisorId,
+            2 => offf.SeniorSupervisorId,
+            3 => offf.HeadOfDepartmentId,
+            _ => null
+        };
+    }
+    return approvalId;
+}
+```
+
+**Multi-step transaction pattern used for data safety:**
+
+```csharp
+await _genericRepository.BeginTransactionAsync();
+// ... save advance record
+// ... save EmployeeAdvanceFor (multiple job types)
+// ... save GroupEmployee (multiple team members)
+await _genericRepository.CommitTransactionAsync();
+// RollbackTransactionAsync on any exception
+```
+
+---
+
+## Database Design
+
+My modules use the `FS` (Field Services) SQL Server schema. Key tables:
+
+| Table | Description |
+|---|---|
+| `FS.Jobs` | Core job records — title, customer, type, status, location (lat/lng), timestamps |
+| `FS.JobTeams` | Technicians assigned to a job (many-to-many via employee) |
+| `FS.JobTeamActivities` | Start/end activity records per team per job |
+| `FS.JobWays` | Daily going/finish tracking per team member |
+| `FS.JobTypes` | Configurable job type lookup |
+| `FS.Divisions` | Geographic or operational division grouping |
+| `FS.EmployeeAdvances` | Advance request records linked to jobs |
+| `FS.EmployeeAdvanceFor` | Job types covered by the advance (one advance, many types) |
+| `FS.GroupEmployee` | Employees included in a group advance request |
+
+All tables implement soft delete (`DeletedAt`, `DeletedBy`) and full audit trail (`CreatedAt`, `CreatedBy`, `UpdatedAt`, `UpdatedBy`, `LIP`, `LMAC`).
+
+---
+
+## Key Technical Decisions
+
+**Generic Repository Pattern**
+All data access goes through `IGenericRepository<T>`, keeping service code clean and testable without writing raw EF Core in every service.
+
+**Pagination Service**
+A shared generic `PaginationService<TEntity, TViewModel>` handles all paginated lists across the system. I used it for both the job list and advance list with custom sort and search predicates.
+
+**AsNoTracking for Read Queries**
+All read-only queries use `.AsNoTracking()` to reduce EF Core memory overhead on large ERP datasets.
+
+**Database Transactions for Multi-Table Saves**
+Any operation that touches more than one table (advance + advance-for + group-employee) is wrapped in a database transaction to prevent partial saves.
+
+**Dynamic Approval Resolution at Submit Time**
+The approval chain is resolved when the request is submitted, not when it is approved. This ensures the correct person is notified immediately and the record is not left in an ambiguous state.
 
 ---
 
@@ -166,118 +249,46 @@ GCTL_APP_ERP-Project/
 
 ### Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8)
-- [SQL Server](https://www.microsoft.com/en-us/sql-server) (Express or Developer edition)
-- [Visual Studio 2022](https://visualstudio.microsoft.com/) (v17+ recommended)
+- .NET 8 SDK
+- SQL Server (Express or Developer edition)
+- Visual Studio 2022
 
-### Installation
+### Setup
 
-**1. Clone the repository**
+**1. Clone**
 ```bash
 git clone https://github.com/Tahajjod017/GCTL_APP_ERP-Project.git
 cd GCTL_APP_ERP-Project
 ```
 
-**2. Configure the database connection**
+**2. Configure database connection**
 
-Open `GCTL_App/appsettings.json` and update the connection string:
+Edit `GCTL_App/appsettings.json`:
 ```json
 "ConnectionStrings": {
   "connection": "Server=YOUR_SERVER; Database=HRM_DB_GCTL; Trusted_Connection=True; TrustServerCertificate=True;"
 }
 ```
 
-**3. Apply database migrations**
+**3. Apply migrations**
 ```bash
-cd GCTL_App
-dotnet ef database update --project ../GCTL.Data
+dotnet ef database update --project GCTL.Data --startup-project GCTL_App
 ```
 
-**4. Run the application**
+**4. Run**
 ```bash
+cd GCTL_App
 dotnet run
 ```
 
-Or press **F5** in Visual Studio.
-
-**5. Open in browser**
-```
-https://localhost:7000
-```
-The default landing page is the Login screen (`/Account/Login`).
-
----
-
-## Authentication
-
-The system uses a **dual authentication strategy**:
-
-### Web (MVC) — Cookie Authentication
-- Session-based cookies with HttpOnly and Secure flags
-- 30-minute sliding expiration
-- Login: `/Account/Login`
-- Logout: `/Account/Logout`
-- Access Denied: `/Home/AccessDenied`
-- Account lockout after **3 failed attempts** (30-minute lockout)
-
-### API (Mobile/Integration) — JWT Bearer
-- JWT tokens issued on API login
-- Token validity: 30 minutes (configurable in `appsettings.json`)
-- Pass token as: `Authorization: Bearer <token>`
-- Dynamic issuer/audience validation based on incoming request host
-
-### Authorization Policies
-| Policy | Scheme | Used By |
-|---|---|---|
-| `WebPolicy` | Cookies | MVC Controllers and Views |
-| `ApiPolicy` | JwtBearer | API Controllers |
-
----
-
-## API Documentation
-
-Swagger UI is available in **Development mode** at:
-```
-https://localhost:7000/swagger
-```
-
-All API endpoints are separated from MVC routes and decorated with `[ApiController]`. JWT token authentication is required for all API calls.
-
----
-
-## Configuration
-
-Key settings in `appsettings.json`:
-
-```json
-{
-  "ConnectionStrings": {
-    "connection": "your-sql-server-connection-string"
-  },
-  "Jwt": {
-    "Key": "your-secret-key-minimum-32-characters",
-    "TokenValidityMins": 30
-  },
-  "ApplicationSettings": {
-    "VirtualPath": "FMS"
-  },
-  "SMSSetting": {
-    "IsEnabled": true,
-    "UserId": "your-sms-provider-id",
-    "Password": "your-sms-password"
-  }
-}
-```
-
-> **Security Note:** Never commit real credentials to version control. Use [.NET User Secrets](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets) or environment variables for sensitive values in production.
+Default login route: `/Account/Login`
 
 ---
 
 ## Author
 
 **Tahajjod Bhuiya**
-Full-Stack ASP.NET Core Engineer
-American International University — Bangladesh (AIUB), CSE
+Full-Stack ASP.NET Core Engineer — AIUB, CSE Graduate
 
 - GitHub: [@Tahajjod017](https://github.com/Tahajjod017)
 - LinkedIn: [tahajjod-bhuiya-62](https://linkedin.com/in/tahajjod-bhuiya-62)
@@ -285,4 +296,4 @@ American International University — Bangladesh (AIUB), CSE
 
 ---
 
-*Developed during internship at GCTL Infosys (Germany Computer and Telecommunication Limited), Dhaka, Bangladesh.*
+*Field Services and Employee Advance modules developed during internship at GCTL Infosys (Germany Computer and Telecommunication Limited), Dhaka, Bangladesh. The full ERP system was built by a 10-person team. This repository contains only my personal contributions.*
