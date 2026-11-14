@@ -1,0 +1,7 @@
+
+db-backup/
+*.bak
+bin/
+obj/
+.vs/
+.env

@@ -1,0 +1,28 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    platform: linux/amd64
+    container_name: gctl-db
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "${MSSQL_SA_PASSWORD}"
+    ports:
+      - "1434:1433"
+    volumes:
+      - sqldata:/var/opt/mssql
+      - ./db-backup:/backup:ro
+
+  web:
+    build: .
+    image: gctl-app:1.0
+    container_name: gctl-app
+    ports:
+      - "8080:8080"
+    environment:
+      ConnectionStrings__connection: "Server=db;Database=HRM_DB_GCTL;User Id=sa;Password=${MSSQL_SA_PASSWORD};MultipleActiveResultSets=True;Encrypt=False;TrustServerCertificate=True"
+      Jwt__Key: "${JWT_KEY}"
+    depends_on:
+      - db
+
+volumes:
+  sqldata:
