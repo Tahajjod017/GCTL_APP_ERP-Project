@@ -8,7 +8,7 @@
 
 ## My Role
 
-I was part of a 10-person development team working on the full GCTL ERP system during my internship at GCTL Infosys. My individual contribution covered two major modules: the Field Services system (job creation, technician dispatch, calendar, maps, activity tracking) and the Employee Advance Approval Matrix (multi-level approval routing with dynamic designation resolution).
+I was part of a 10-person development team working on the full GCTL ERP system during my Internship and growing as Junior Software Developer at GCTL Infosys. My individual contribution covered two major modules: the Field Services system (job creation, technician dispatch, calendar, maps, activity tracking) and the Employee Advance Approval Matrix (multi-level approval routing with dynamic designation resolution).
 
 ---
 
