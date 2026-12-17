@@ -2,7 +2,7 @@
 
 > **My contribution to the GCTL ERP system** — a large-scale, multi-module Enterprise Resource Planning platform built at GCTL Infosys (Germany Computer and Telecommunication Limited), Dhaka, Bangladesh.
 >
-> This repository contains only the modules I personally designed, built, and own: **Field Services** and ** (Approval Matrix)**.
+> This repository contains the modules, designed, built, and own: **Field Services** and ** (Approval Matrix)**.
 
 ---
 
